@@ -65,7 +65,7 @@
 <subsection xml:id="unit3a-6-benefits-challenges">
   <title>Benefits and Challenges in Parallel Computing</title>
   <p>
-    Solutions that use parallel computing can scale up which means that they can get faster as we add more processors. However, there is a limit to this speed up. Parallel computing consists of a parallel portion and a sequential portion. The sequential portion is usually before and after the parallel part to divide the workload and combine the results. The time taken is the sum of the time taken in the sequential and parallel parts. This means the efficiency of the solution is limited by the sequential portion, at some point, adding parallel portions will no longer meaningfully increase efficiency.
+    Solutions that use parallel computing can scale up, meaning they get faster as we add more processors. However, there is a limit to this speedup. Parallel computing consists of a parallel portion and a sequential portion. The sequential portion is usually before and after the parallel part to divide the workload and combine the results. The time taken is the sum of the time taken in the sequential and parallel parts. This means the efficiency of the solution is limited by the sequential portion, at some point, adding parallel portions will no longer meaningfully increase efficiency.
   </p>
 </subsection>
 
@@ -84,8 +84,7 @@
 </p>
 <ul>
 <li><p>Was it faster to use four processors instead of two? </p></li>
-<li><p>We can compute the <term>speedup</term> of a parallel solution by dividing the time it took to do the task sequentially by the time it took to complete the task in parallel. What is the speedup of your sorting algorithm?</p></li>
-<li><p>How was the speedup affected by the sequential part of the algorithm which was merging the sorted cards at the end?</p></li>
+<li><p>How was the speedup affected by the sequential part of the algorithm, which was merging the sorted cards at the end?</p></li>
 </ul>
   </statement>
   <response/>
@@ -94,7 +93,7 @@
 <subsection xml:id="unit3a-6-distributed-computing">
   <title>Distributed Computing</title>
   <p>
-    In <term>Distributed Computing</term>, multiple networked computers are used to solve a problem. Distributed computing allows problems to be solved that could not be solved on a single computer because of the required long processing time or large storage needs. And it allows much larger problems to be solved quicker than they could be solved using a single computer.
+    In <term>Distributed Computing</term>, multiple networked computers are used to solve a problem. Distributed computing enables solving problems that could not be solved on a single computer due to long processing times or large storage requirements. And it allows much larger problems to be solved quicker than they could be solved using a single computer.
   </p>
 <image source="_static/Unit3images/distributed.png" width="100%" alt="parallel computing vs distributed computing"/>
 
@@ -109,7 +108,7 @@
 <feedback><p>Review the vocabulary in this lesson and and try again.</p></feedback>
 <cardsort>
 <match><premise>sequential computing</premise><response>a computational model in which operations are performed in order, one at a time on one processor or computer</response></match>
-<match><premise>parallel computing</premise><response>a computational model where a problem or program is broken into multiple smaller sequential computing operations some of which are performed simultaneously in parallel. This is usually on one computer with multiple processors but it could also use multiple computers.</response></match>
+<match><premise>parallel computing</premise><response>a computational model where a problem or program is broken into multiple smaller sequential computing operations, some of which are performed simultaneously in parallel. This is usually on one computer with multiple processors but it could also use multiple computers.</response></match>
 <match><premise>distributed computing</premise><response>a computational model in which multiple networked computers are used to run a program</response></match>
 <match><premise>speedup</premise><response>the time it took to complete the task sequentially divided by the time it took to complete the task when done in parallel</response></match>
 </cardsort>
