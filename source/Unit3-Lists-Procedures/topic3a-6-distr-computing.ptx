@@ -77,7 +77,7 @@
 
 <ol>
 <li><p><term>Parallel Sorting with 2 Processors</term>: Divide the group's deck of cards into two roughly equal stacks of cards and give two team members each stack. Start the timer and have each of the two team members sort their stack of cards in parallel. When they are done, have a team member merge together the two stacks into one sorted deck of cards. Stop the timer. How long did it take?</p></li>
-<li><p><term>Parallel Algorithm with 3-4 processors</term>: Divide the group's deck of cards into roughly equal stacks of cards and give each team member one stack. Start the timer and have each team member sort their stack. Then have one team member merge together the smaller, sorted stacks to make one sorted stack. Stop the timer. How long did it take?</p></li>
+<li><p><term>Parallel Algorithm with 3-4 processors</term>: Shuffle the deck again before this trial. Divide the group's deck of cards into roughly equal stacks of cards and give each team member one stack. Start the timer and have each team member sort their stack. Then have one team member merge together the smaller, sorted stacks to make one sorted stack. Stop the timer. How long did it take?</p></li>
 </ol>
 <p>
   Answer these questions below:
