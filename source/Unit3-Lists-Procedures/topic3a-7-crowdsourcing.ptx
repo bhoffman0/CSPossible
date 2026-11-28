@@ -5,12 +5,125 @@
   <title>Crowdsourcing (2026)</title>
 <introduction>
   <p>
-    
+    Another way to solve hard problems is to use <term>crowdsourcing</term>. Crowdsourcing is a way to get a large number of people to work on a problem. The idea is that if you have a hard problem, you can break it up into smaller pieces and give those pieces to many people to work on. Each person works on their piece and then the results are combined to get the final solution. This is similar to distributed computing, but instead of using computers, we are using people.
   </p>
 </introduction>
 
-   <subsection xml:id="unit3a-7-review">
-    <title>Crowdsourcing Review</title>
+<subsection xml:id="unit3a-7-citizen-science-apps">
+  <title>Citizen Science Apps</title>
+<p>
+  As an example of a computing innovation, let's explore citizen science apps. Citizen science apps rely on a concept called crowdsourcing, where data or information is collected from a large number of people via the Internet. Crowdsourcing allows people to collaborate on a project by each contributing a small portion of the data, the funding, etc.
+</p>
+<p>
+  <url href="https://crowdandcloud.org/watch-the-episodes/episode-one#">Watch Episode 1 of The Crowd and the Cloud</url>. If you do not have time to watch the entire hour-long episode, then focus on the OpenStreetMap [16:55-28:30] and EyesOnALZ [28:30-41:57] segments. 
+</p>
+<p>
+  <url href="https://crowdandcloud.org/watch-the-episodes/episode-one#"><image source="_static/Unit3images/CrowdtoCloudEp1.png" width="50%" alt="episode 1: even big data starts small"/></url>
+</p>
+</subsection>
 
-   </subsection>
+<subsection xml:id="unit3a-7-impact-of-citizen-science-apps">
+  <title>Impact of Citizen Science Apps</title>
+  <p>
+    Citizen science apps have had a significant impact on the world. For example, OpenStreetMap has been used to create maps of areas affected by natural disasters, such as earthquakes and floods. EyesOnALZ has been used to collect data on the progression of Alzheimer's disease. These apps have also been used to collect data on wildlife populations, air quality, and more.
+  </p>
+  <p>
+    Search the citizen science projects listed at <url href="https://scistarter.org/">SciStarter Find a Project</url>. Use one of the projects listed to answer the questions below. Make sure the citizen science project includes a computer, website, or mobile app as a part of its functionality.
+  </p>
+
+<activity label="unit3a-7-citizen-science-apps-shortans-purpose-functionality">
+  <statement>
+    <p>
+      What citizen science app did you explore? What is the <term>purpose</term> of the app? Describe the <term>functionality</term> of the app.
+    </p>
+    <p>
+      Remember that purpose is the reason the app was created and functionality is what the app does. 
+    </p>
+    <p><em>
+      For example, the purpose of the BloomWatch app is to collect data on cyanobacteria blooms in water. The functionality of the app is to allow users to take pictures of cyanobacteria blooms in water and submit the image along with the date, the state and town, weather conditions, surface water conditions, bloom size, public access to the water, and any comments they'd like to add.
+    </em></p>
+  </statement>
+  <response/>
+</activity>
+
+<activity label="unit3a-7-citizen-science-apps-shortans-data-collection">
+  <statement>
+    <p>
+      What data does the app use and how does the app use the data collected?
+    </p>
+    <p>
+      (Hint: you might need to look at screenshots of the app to find out the data it collects.)
+    </p>
+    <p>
+      <em>For example, as a citizen scientist using the BloomWatch app, you would take pictures of cyanobacteria blooms in water and submit the image along with the date, the state and town, weather conditions, surface water conditions, bloom size, public access to the water, and any comments you'd like to add. BloomWatch specifies they will store it in a public database for analysis in helping to understand the occurrence and locations of cyanobacteria blooms, but they might also send the data to state water quality agencies.</em>
+    </p>
+  </statement>
+  <response/>
+</activity>
+
+<activity label="unit3a-7-citizen-science-apps-shortans-impacts">
+  <statement>
+    <p>
+      What are the intended positive impacts of your citizen science app? What might be some unintended negative impacts? You might consider impacts on society, the economy, culture, etc.
+    </p>
+  </statement>
+  <response/>
+</activity>
+
+
+</subsection>
+
+<subsection xml:id="unit3a-7-review">
+<title>Crowdsourcing Review</title>
+
+<activity label="unit3a-crowdsourcing-vocabulary">
+<title>Crowdsourcing Vocabulary</title>
+<statement><p>Review the vocabulary in this lesson. Drag the vocabulary term from the left and drop it on its correct definition on the right. Click the "Check Me" button to see if you are correct.</p></statement>
+<feedback><p>Review the vocabulary in this lesson and and try again.</p></feedback>
+<cardsort>
+<match><premise>crowd sourcing</premise><response>the practice of obtaining input or information from a large number of people via the Internet</response></match>
+<match><premise>citizen science</premise><response>the participation of non-scientists in scientific research, generally through crowd sourcing</response></match>
+<match><premise>app</premise><response>a program that runs on a computer or any computing device</response></match>
+<match><premise>purpose</premise><response>why an app exists or its goal</response></match>
+<match><premise>functionality</premise><response>what an app does when used</response></match>
+</cardsort>
+</activity>
+
+<activity label="unit3a-crowdsourcing-mcq-citizen-science-apps">
+<statement><p>
+A citizen science mobile app allows volunteers to photograph local plants and upload the images along with GPS coordinates to help researchers track invasive species across a region. Which of the following best describes how this app uses crowdsourcing to solve a problem?
+</p></statement>
+<choices>
+<choice ><statement><p>It uses a centralized supercomputer to generate synthetic images of invasive plants when real-world data is unavailable.</p></statement><feedback><p>Generating synthetic data on a supercomputer is modeling or simulation, not crowdsourcing, which relies on contributions from many people.</p></feedback></choice>
+<choice correct="yes"><statement><p>It distributes small data-collection tasks to a large number of people via the Internet so researchers can gather observations at a scale that would be difficult for a small team alone.</p></statement><feedback><p>Crowdsourcing enables large-scale problem solving by having many individuals contribute small pieces of data or effort—here, local sightings and locations—over the Internet.</p></feedback></choice>
+<choice ><statement><p>It restricts data submissions to certified botanists so that every uploaded image is guaranteed to be accurate without verification.</p></statement><feedback><p>While expert review or validation is often important in citizen science, limiting participation only to certified specialists removes the broad public participation that characterizes crowdsourcing.</p></feedback></choice>
+<choice ><statement><p>It automatically deletes location metadata from user photos to prevent researchers from analyzing geographic patterns.</p></statement><feedback><p>Stripping location data entirely would defeat the purpose of tracking where invasive species occur geographically (though apps do sometimes blur or protect sensitive locations like endangered species habitats).</p></feedback></choice>
+</choices>
+</activity>
+
+<activity label="unit3a-crowdsourcing-mcq-data-concerns">
+<statement><p>
+A popular citizen science app asks users to snap photos of backyard wildlife and automatically attaches device GPS coordinates and user account usernames to each public map pin. Which of the following is a plausible unintended negative impact or privacy risk of this design?
+</p></statement>
+<choices>
+<choice ><statement><p>Researchers will be unable to store image files in a database because GPS coordinates are incompatible with digital photos.</p></statement><feedback><p>Photos and metadata (like GPS coordinates) are routinely stored together in databases; there is no technical incompatibility preventing this.</p></feedback></choice>
+<choice ><statement><p>The mobile app will stop functioning whenever a user enters an area with weak cellular reception.</p></statement><feedback><p>Many citizen science apps cache data locally and sync later when connectivity returns, and losing signal is a technical limitation rather than a data-privacy impact.</p></feedback></choice>
+<choice ><statement><p>Crowdsourced data will always be legally inadmissible in scientific research regardless of how it is collected.</p></statement><feedback><p>Crowdsourced citizen science data is widely used in legitimate scientific studies and environmental monitoring, often alongside quality-control and verification steps.</p></feedback></choice>
+<choice correct="yes"><statement><p>Volunteers may have their home locations or daily routines exposed because exact GPS coordinates are linked to identifiable accounts on a public map.</p></statement><feedback><p>Collecting and publicly exposing precise location data tied to user identities creates real privacy risks, such as revealing where someone lives or frequents. On the AP CSP exam, evaluating privacy risks from collecting and storing personal data is a key skill.</p></feedback></choice>
+</choices>
+</activity>
+
+<activity label="unit3a-crowdsourcing-mcq-ethical-concerns">
+<statement><p>
+A city launches a crowdsourced app inviting residents to report damaged sidewalks and streetlights so public works crews can prioritize repairs. Which of the following best describes an ethical or equity concern associated with relying solely on crowdsourced reports from this app?
+</p></statement>
+<choices>
+<choice correct="yes"><statement><p>Neighborhoods with lower smartphone ownership, limited Internet access, or lower awareness of the app may be underrepresented in repair data, leading to unequal service delivery.</p></statement><feedback><p>Computing innovations can have uneven impacts across society due to digital divides (such as unequal access to smartphones, reliable broadband, or digital literacy), potentially skewing data toward certain communities and creating equity issues.</p></feedback></choice>
+<choice ><statement><p>Repair crews will receive too much information and will be legally prohibited from fixing infrastructure reported by citizens.</p></statement><feedback><p>Crowdsourced civic reporting is generally intended to help agencies identify issues, not bar them from performing repairs.</p></feedback></choice>
+<choice ><statement><p>Using a mobile app to log maintenance requests violates copyright law because public infrastructure is government property.</p></statement><feedback><p>Reporting public infrastructure conditions does not inherently violate copyright law.</p></feedback></choice>
+<choice ><statement><p>Crowdsourcing eliminates the need for human decision-making when budgeting city funds.</p></statement><feedback><p>Data from crowdsourced apps informs decisions, but humans still weigh priorities, budgets, safety, and fairness when allocating resources.</p></feedback></choice>
+</choices>
+</activity>
+
+</subsection>
 </section>
