@@ -110,7 +110,7 @@
 <cardsort>
 <match><premise>sequential computing</premise><response>a computational model in which operations are performed in order, one at a time on one processor or computer</response></match>
 <match><premise>parallel computing</premise><response>a computational model where a problem or program is broken into multiple smaller sequential computing operations some of which are performed simultaneously in parallel. This is usually on one computer with multiple processors but it could also use multiple computers.</response></match>
-<match><premise>distributed computing</premise><response>a computational model in which operations are performed in order, one at a time on one processor or computer</response></match>
+<match><premise>distributed computing</premise><response>a computational model in which multiple networked computers are used to run a program</response></match>
 <match><premise>speedup</premise><response>the time it took to complete the task sequentially divided by the time it took to complete the task when done in parallel</response></match>
 </cardsort>
 </activity>
