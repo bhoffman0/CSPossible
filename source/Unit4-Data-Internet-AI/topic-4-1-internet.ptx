@@ -907,7 +907,7 @@
         <p>Host 1 → A → D → G → H → Host 2</p>
       </statement>
       <feedback>
-        <p>Correct! This is the only possible paths from Host 1 to Host 2.</p>
+        <p>Correct! This is the only possible path from Host 1 to Host 2.</p>
       </feedback>
       </choice>
     <choice>
