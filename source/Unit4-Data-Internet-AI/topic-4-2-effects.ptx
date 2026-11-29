@@ -1,28 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="topic-4-2-effects">
-  <time minutes="90" />
+  <time minutes="45" />
   <title>Effects of Technology</title>
 
   <idx>effects-of-technology</idx>
   <introduction>
     <p>Quick Links:
-      <xref text="global" ref="beneficial-and-harmful-effects, impacts-beyond-intended-purpose,
+      <xref text="global" ref="benefits-harms, unintended-impacts,
       LOs-4-2, vocab-4-2"/>
     </p>
-    <p>
-      In this topic, we analyze how technology can create both benefits and harms,
-      including effects beyond intended use.
+
+    <p>Are you addicted to your phone? The first iPhone was released in 2007 and rapidly became 
+      an essential part of our lives. The average American spends more than 4 hours a day on their phone.        In this topic, we explore how technology can have both beneficial and harmful effects,
+      and how it can have impacts beyond its intended purpose.
     </p>
+    <image source="_static/Unit4images/phones.jpg" alt="students on phones" width="60%"/>
+
   </introduction>
 
-  <subsection xml:id="beneficial-and-harmful-effects">
-    <title>Beneficial and Harmful Effects</title>
+  <subsection xml:id="benefits-harms">
+    <title>Beneficial and Harmful Effects of Technology</title>
 
+    <p>Technology has changed the world and our lives in many ways.
+      It has made our lives easier and better, but it has also created
+      new challenges. For example, while smartphones have made it easier to stay connected and access information, they have also led to issues such as reduced face-to-face communication and increased distractions.</p>
     <note>
       <title>4.2.A.1</title>
       <p>
-        Technology is created and used by people, and human choices shape how it affects others.
+        Technology is created and used by people, and human choices shape how it affects 
+        others.
       </p>
     </note>
 
@@ -34,7 +41,63 @@
       </p>
     </note>
 
-    <note>
+    <activity label="smartphones-effects">
+      <title>Traditional vs. Smartphone-Enabled Work</title>
+  <statement>
+    <p>
+      Smartphones have changed how people complete tasks in the workplace.
+      Match each example with the correct category: Traditional approach
+      or Smartphone-enabled approach.
+    </p>
+  </statement>
+
+  <feedback>
+    <p>
+      Smartphones allow workers to access information, communicate,
+      navigate, and update records while away from the office. Consider
+      which tasks describe older methods and which describe newer
+      smartphone-enabled methods.
+    </p>
+  </feedback>
+
+  <cardsort>
+    <match>
+      <premise>Use a paper map to find a customer's office</premise>
+      <premise>Call the office to check the day's appointments</premise>
+      <premise>Write customer orders on paper</premise>
+      <premise>Wait until returning to the office to update customer records</premise>
+      <response>Traditional approach</response>
+    </match>
+
+    <match>
+      <premise>Use GPS maps app for directions</premise>
+      <premise>Receive appointment updates and reminders on phone</premise>
+      <premise>Enter orders directly into an app</premise>
+      <premise>Access customer records and update information while traveling</premise>
+      <response>Smartphone-enabled approach</response>
+    </match>
+  </cardsort>
+</activity>
+
+<activity label="phone-usage">
+        <title>Smartphone Usage</title>
+        <statement>
+          <p>How many hours a day do you spend on your smartphone? Try to estimate it first, and then check the
+            Settings/Screen Time or Digital Wellbeing to answer the following questions. If you do not have a smartphone, use the image below instead:
+          </p>
+          <image source="_static/Unit4images/screentime.jpg" alt="screen time example" width="50%"/>
+          <ol>
+            <li>How many hours a day do you estimate you spend on your smartphone?</li>
+            <li>According to your phone settings, what is the average number of hours you (or the user for the image above) spend on a smartphone per day?</li>
+            <li>What were the top 3 apps used?</li>
+            <li>How many of the hours per day were for Social/Entertaintment vs. Productivity apps?</li>
+            <li>Do you think your phone use helps or hurts your productivity?</li>
+          </ol>
+        </statement>
+        <response/>
+        </activity>
+
+      <note>
       <title>4.2.A.3</title>
       <p>
         A new technology can have both beneficial and harmful effects depending on the user,
@@ -43,22 +106,143 @@
       </p>
     </note>
 
-    <note>
-      <title>4.2.A.4</title>
+      <activity label="smartphones-benefits-harms">
+        <title>Smartphones Benefits and Harms</title>
+        <statement>
+          <p>Answer the questions below about the benefits and harms of smartphones.
+          </p>
+          <ol>
+            <li>What are some ways that smartphones have changed your daily habits and routines?</li>
+            <li>What are some potential benefits of using smartphones in your daily life?</li>
+            <li>What are some potential harms or negative effects of using smartphones in your daily life?</li>
+          </ol>
+        </statement>
+        <response/>
+        </activity>
+
+  <activity label="phonehabits">
+    <title>Phone Habits</title>
+    <statement>
       <p>
-        Advances in technology can increase creativity and capabilities in many fields
-        (e.g., medicine, engineering, communication, and the arts). They can also create
-        risks when tools are misused to cause harm, when people over-rely on outputs
-        without checking accuracy, when misinformation spreads faster or seems more believable,
-        or when unequal access limits opportunities and widens gaps in education, jobs,
-        or services.
+       In the following program, you will investigate your smartphone usage. First, 
+       put in the estimate number of hours you spend on your phone for the last week from Sunday through Saturday (check Settings/Screen Time or Digital Wellbeing on your phone) in the screentime list. Then, write functions that calculate the total weekly usage, the average daily usage over the week, and the estimated 
+       total number of hours that you spend on your phone in a year.  
       </p>
-    </note>
+    </statement>
+<program interactive="activecode" language="python">
+    <code>
+# Smartphone Usage Investigation
+# Daily screen time in hours
+# TODO: initialize the list with your own data in the last week
+screentime = []
+
+# TODO: Write a function to calculate the total weekly usage
+def total_weekly_usage(screentime):
+    total = 0
+    # Use a for-loop to traverse the screentime list
+    # and calculate the total usage in the week
+
+    return total
+
+# TODO: Write a function to calculate the average daily usage
+def average_daily_usage(screentime): 
+    average = 0
+    # Use a for-loop or call the total_weekly_usage(screentime) function
+    # Calculate the average by dividing total by the len of the screentime list
+    
+    return average
+
+# TODO: Write a function to calculate the estimated yearly usage
+def estimated_yearly_usage(screentime):
+    yearly = 0
+    # Use a for-loop or call the average_daily_usage(screentime) function
+    # Calculate the estimated yearly usage by multiplying total by 365 days in a year
+    
+    return yearly
+    
+def main():
+    print("Smartphone Usage Report")
+    print("Weekly total screen time:", total_weekly_usage(screentime))
+    print("Average daily screen time:", average_daily_usage(screentime))
+    print("Estimated yearly screen time:", estimated_yearly_usage(screentime))
+
+main()
+</code>
+<tests>
+from unittest.gui import TestCaseGui
+
+class myTests(TestCaseGui):
+    def test1(self):
+        self.assertLessEqual(7, len(screentime), "The screentime list should have at least 7 values for the last week")
+        self.assertIn("for", self.getEditorText(), "Use a for loop to traverse the screentime list")
+        self.assertIn("len(screentime)", self.getEditorText(), "Divide by len(screentime) to calculate the average daily usage")
+        test_screen_time = [6,4,5,5,5,3,7]
+        self.assertEqual(35, total_weekly_usage(test_screen_time), "The total weekly screen time on test data [6,4,5,5,5,3,7] should be 35")
+        self.assertEqual(5, average_daily_usage(test_screen_time), "The average daily screen time on test data [6,4,5,5,5,3,7] should be 5")
+        self.assertEqual(1825.0, estimated_yearly_usage(test_screen_time), "The estimated yearly screen time on test data [6,4,5,5,5,3,7] should be 1825.0")
+
+myTests().main()
+    </tests>
+  </program>
+</activity>
+
   </subsection>
 
-  <subsection xml:id="impacts-beyond-intended-purpose">
-    <title>Impacts Beyond Intended Purpose</title>
+  <subsection xml:id="digital-divide">
+    <title>The Digital Divide</title>
 
+    <p>The <term>digital divide</term> refers to the gap between those who have access to computers, the Internet, and other digital technology, and those who do not. This divide can be based on socioeconomic status, geographic location, or demographic factors.</p>
+
+    <note>
+      <title>4.2.B.3</title>
+      <p>
+        As technologies spread, they can also create unequal impacts. 
+        The <term>digital divide</term> refers
+        to differences in access to computing devices and the Internet based on socioeconomic,
+        geographic, or demographic factors.
+      </p>
+    </note>
+
+    <note>
+      <title>4.2.B.4</title>
+      <p>
+        The digital divide affects both groups and individuals by shaping who can participate
+        fully in digital spaces and benefit from technology. It can be affected by the actions
+        of individuals, organizations, and governments.
+      </p>
+    </note>
+
+    <activity label="internet-access">
+        <title>Internet Access by Country</title>
+        <statement>
+          <p>Investigate the differences in internet access across different countries at
+            <url href="https://en.wikipedia.org/wiki/List_of_countries_by_number_of_internet_users">https://en.wikipedia.org/wiki/List_of_countries_by_number_of_internet_users</url> to answer the questions below.
+          </p>
+          <ol>
+            <li>In the site above, click on the arrow by Rate in the table at the site above to sort by population percentage that uses the internet. What are the top 3 countries that have the highest percentage of their population using the internet?</li>
+            <li>What are the top 3 countries that have the lowest percentage of their population using the internet?</li>
+            <li>What are some ways that schools and libraries can help to bridge the digital divide?</li>
+          </ol>
+        </statement>
+        <response/>
+        </activity>
+
+
+    <note>
+      <title>4.2.B.5</title>
+      <p>
+        Because impacts can be uneven, responsible developers consider who may be unable to
+        access or use the technology and who may be negatively affected by its design or use.
+        They design features and supports to reduce barriers to access, usability, and participation.
+      </p>
+    </note>
+
+
+
+    </subsection>
+    <subsection xml:id="impacts">
+      <title>Unintended Impacts of Technology</title>
+  
     <note>
       <title>4.2.B.1</title>
       <p>
@@ -75,33 +259,7 @@
       </p>
     </note>
 
-    <note>
-      <title>4.2.B.3</title>
-      <p>
-        As technologies spread, they can also create unequal impacts. The digital divide refers
-        to differences in access to computing devices and the Internet based on socioeconomic,
-        geographic, or demographic factors.
-      </p>
-    </note>
-
-    <note>
-      <title>4.2.B.4</title>
-      <p>
-        The digital divide affects both groups and individuals by shaping who can participate
-        fully in digital spaces and benefit from technology. It can be affected by the actions
-        of individuals, organizations, and governments.
-      </p>
-    </note>
-
-    <note>
-      <title>4.2.B.5</title>
-      <p>
-        Because impacts can be uneven, responsible developers consider who may be unable to
-        access or use the technology and who may be negatively affected by its design or use.
-        They design features and supports to reduce barriers to access, usability, and participation.
-      </p>
-    </note>
-
+  
     <note>
       <title>4.2.B.6</title>
       <p>
@@ -120,6 +278,19 @@
         choices about how they use a tool and helps developers revise designs more responsibly.
       </p>
     </note>
+
+        <note>
+      <title>4.2.A.4</title>
+      <p>
+        Advances in technology can increase creativity and capabilities in many fields
+        (e.g., medicine, engineering, communication, and the arts). They can also create
+        risks when tools are misused to cause harm, when people over-rely on outputs
+        without checking accuracy, when misinformation spreads faster or seems more believable,
+        or when unequal access limits opportunities and widens gaps in education, jobs,
+        or services.
+      </p>
+    </note>
+
   </subsection>
 
   <subsection xml:id="LOs-4-2">
