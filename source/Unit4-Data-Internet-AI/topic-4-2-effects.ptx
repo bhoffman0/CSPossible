@@ -7,12 +7,13 @@
   <idx>effects-of-technology</idx>
   <introduction>
     <p>Quick Links:
-      <xref text="global" ref="benefits-harms, unintended-impacts,
-      LOs-4-2, vocab-4-2"/>
+      <xref text="global" ref="benefits-harms, digital-divide, unintended-impacts, project-impacts,
+      LOs-4-2"/>
     </p>
 
     <p>Are you addicted to your phone? The first iPhone was released in 2007 and rapidly became 
-      an essential part of our lives. The average American spends more than 4 hours a day on their phone.        In this topic, we explore how technology can have both beneficial and harmful effects,
+      an essential part of our lives. The average American spends more than 4 hours a day on their phone.        
+      In this topic, we explore how technology can have both beneficial and harmful effects,
       and how it can have impacts beyond its intended purpose.
     </p>
     <image source="_static/Unit4images/phones.jpg" alt="students on phones" width="60%"/>
@@ -21,6 +22,9 @@
 
   <subsection xml:id="benefits-harms">
     <title>Beneficial and Harmful Effects of Technology</title>
+
+    <idx>benefits</idx>
+    <idx>harms</idx>
 
     <p>Technology has changed the world and our lives in many ways.
       It has made our lives easier and better, but it has also created
@@ -174,7 +178,7 @@ from unittest.gui import TestCaseGui
 class myTests(TestCaseGui):
     def test1(self):
         self.assertLessEqual(7, len(screentime), "The screentime list should have at least 7 values for the last week")
-        self.assertIn("for", self.getEditorText(), "Use a for loop to traverse the screentime list")
+        self.assertIn("for ", self.getEditorText(), "Use a for loop to traverse the screentime list")
         self.assertIn("len(screentime)", self.getEditorText(), "Divide by len(screentime) to calculate the average daily usage")
         test_screen_time = [6,4,5,5,5,3,7]
         self.assertEqual(35, total_weekly_usage(test_screen_time), "The total weekly screen time on test data [6,4,5,5,5,3,7] should be 35")
@@ -191,7 +195,11 @@ myTests().main()
   <subsection xml:id="digital-divide">
     <title>The Digital Divide</title>
 
-    <p>The <term>digital divide</term> refers to the gap between those who have access to computers, the Internet, and other digital technology, and those who do not. This divide can be based on socioeconomic status, geographic location, or demographic factors.</p>
+    <idx>digital divide</idx>
+
+    <p>The <term>digital divide</term> refers to the gap between those who have access to computers, the Internet, and other digital technology, and those who do not. This divide can be based on socioeconomic status, geographic location, or demographic factors. Recently, access to AI tools has become a new dimension of the digital divide. The following image shows 24 hours of internet activity across the globel in 2012 (<url href="https://en.wikipedia.org/wiki/Carna_botnet">Wikipedia</url>).</p>
+
+    <image source="_static/Unit4images/digitaldividemap.gif" alt="digital divide" width="80%"/>
 
     <note>
       <title>4.2.B.3</title>
@@ -221,7 +229,7 @@ myTests().main()
           <ol>
             <li>In the site above, click on the arrow by Rate in the table at the site above to sort by population percentage that uses the internet. What are the top 3 countries that have the highest percentage of their population using the internet?</li>
             <li>What are the top 3 countries that have the lowest percentage of their population using the internet?</li>
-            <li>What are some ways that schools and libraries can help to bridge the digital divide?</li>
+            <li>Even in the United States, there are still communities with limited internet access, due to no infrastructure in rural areas or economic constraints to affording internet service. What are some ways that schools and libraries can help to bridge the digital divide?</li>
           </ol>
         </statement>
         <response/>
@@ -237,12 +245,87 @@ myTests().main()
       </p>
     </note>
 
+    <activity label="responsible-accessible">
+  <statement>
+    <p>
+      A software development team is creating a website for a public
+      library. During testing, the team discovers that people who use
+      screen readers because of low vision have difficulty navigating the website.
+    </p>
+    <p>Which action would best demonstrate responsible development?</p>
+  </statement>
+  <choices randomize="yes">
+    <choice>
+      <statement>
+        <p>Remove the website's graphical interface entirely.</p>
+      </statement>
+      <feedback>
+        <p>
+          No. Removing the graphical interface entirely is unnecessary
+          and could make the website less usable for other users.
+          Responsible development involves making the existing interface
+          accessible rather than eliminating it.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>Ignore the issue because most users do not use screen readers.</p>
+      </statement>
+      <feedback>
+        <p>
+          No. Responsible development considers the needs of all users,
+          including people with disabilities. Ignoring accessibility
+          problems excludes some people from using the website.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="yes">
+      <statement>
+        <p>
+          Improve the website's accessibility and test it with users
+          who rely on assistive technology.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Correct! Responsible development considers the needs of
+          different users. Improving accessibility and testing with
+          people who rely on assistive technology helps ensure that
+          the website can be used by people with disabilities.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>Require all users to access the website using the same browser.</p>
+      </statement>
+      <feedback>
+        <p>
+          No. Requiring everyone to use the same browser does not
+          address the accessibility problem. The development team
+          should improve the website so it works with screen readers
+          and other assistive technologies.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
 
 
     </subsection>
-    <subsection xml:id="impacts">
+
+    <subsection xml:id="unintended-impacts">
       <title>Unintended Impacts of Technology</title>
-  
+
+      <idx>unintended effects</idx>
+
+      <p>Digital techology has increased our productivity in many ways, but it also has social impacts beyond 
+        its intended purpose. For example, social media platforms were originally designed to connect people 
+        and share information, but they have also been used to spread misinformation and influence public 
+        opinion. Similarly, facial recognition technology was developed for security purposes, but it has 
+        raised concerns about privacy and surveillance. And the rise of Generative AI tools has created new concerns about plagiarism, job displacement, environmental impact, and the potential for bias in decision-making. </p>
+      
     <note>
       <title>4.2.B.1</title>
       <p>
@@ -269,6 +352,72 @@ myTests().main()
       </p>
     </note>
 
+  <activity label="impacts-of-facial-recognition">
+  <statement>
+    <p>
+      A city installs public cameras equipped with facial recognition
+      technology to improve public safety.
+    </p>
+    <p>
+      Which of the following statements illustrate why the technology
+      may have impacts beyond its intended purpose? 
+    </p>
+  </statement>
+  <choices randomize="yes" select="multiple">
+    <choice correct="yes">
+      <statement>
+        <p>
+          The cameras record images of everyone in the area.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Correct! Facial recognition cameras may collect information
+          about people who are not suspected of wrongdoing. This raises
+          privacy concerns beyond the technology's intended purpose of
+          improving public safety.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="yes">
+      <statement>
+        <p>The cameras require electricity to operate.</p>
+      </statement>
+      <feedback>
+        <p>
+          Correct! Operating a large network of cameras requires
+          electricity. Generating that electricity may consume natural
+          resources and contribute to environmental impacts, extending
+          beyond the system's intended purpose.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>The cameras can identify faces more quickly than a human observer.</p>
+      </statement>
+      <feedback>
+        <p>
+          No. This describes a technical capability of facial recognition
+          technology rather than an impact beyond its intended purpose.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>The cameras can store images digitally.</p>
+      </statement>
+      <feedback>
+        <p>
+          No. Digital image storage is a technical feature of the system.
+          Although storing images can create additional privacy risks,
+          this choice does not itself identify a broader impact.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
+
     <note>
       <title>4.2.B.7</title>
       <p>
@@ -278,6 +427,20 @@ myTests().main()
         choices about how they use a tool and helps developers revise designs more responsibly.
       </p>
     </note>
+
+    <activity label="social-media-misinformation">
+      <title>Social Media Misinformation</title>
+      <statement>
+        <p>A social media platform like Facebook or Instagram allows users to share posts with text, photographs, and videos. Its recommendation algorithm promotes posts that are likely to generate high levels of user engagement. However, this can lead to the spread of misinformation and AI-generated  fake media content. There are also concerns about censorship if the platform removes content that may be false or misleading.</p>
+        <ol>
+        <li>What are some examples of misinformation that can be spread on social media?</li>
+        <li>How can the spread of misinformation on social media impact individuals and society?</li>
+        <li>Do you think social media platforms should be responsible for identifying and removing misinformation? Is this censorship or protecting users or both?</li>
+        <li>What are some responsible ways that the platform developers can address the spread of misinformation?</li>   
+      </ol>
+      </statement>
+      <response/>
+    </activity>
 
         <note>
       <title>4.2.A.4</title>
@@ -290,8 +453,33 @@ myTests().main()
         or services.
       </p>
     </note>
-
+    
   </subsection>
+
+  <subsection xml:id="project-impacts">
+    <title>The Impacts of Technology Project</title>
+
+    <p>In this project, you will select a computing innovation and explore the impacts of this innovation.</p>
+1
+
+    <project label="technology-impact-project">
+      <title>Technology Impact Project</title>
+      <statement>
+        <p>In groups or individually, choose a computing innovation or technology like smartphones, 
+          self-driving cars, social media, generative AI, facial recognition, or another technology of your choice,
+          and research its impacts on society. Answer the following questions: </p>
+          <ol>
+            <li>What is the computing innovation or technology you are researching?</li>
+            <li>What is the primary intended purpose of this technology?</li>
+            <li>What are some beneficial effects of this technology?</li>
+            <li>What are some harmful effects of this technology?</li>
+            <li>What are some unintended impacts of this technology?</li>
+            <li>What are some ways that developers could redesign the technology to reduce harmful or unintended effects?</li>
+          </ol>
+      </statement>
+      <response/>
+    </project>
+</subsection>
 
   <subsection xml:id="LOs-4-2">
     <title>Learning Objectives Review</title>
@@ -311,7 +499,4 @@ myTests().main()
     </remark>
   </subsection>
 
-  <subsection xml:id="vocab-4-2">
-   <title>Vocabulary Review</title>
-  </subsection>
 </section>
