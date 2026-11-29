@@ -197,7 +197,11 @@ myTests().main()
 
     <idx>digital divide</idx>
 
-    <p>The <term>digital divide</term> refers to the gap between those who have access to computers, the Internet, and other digital technology, and those who do not. This divide can be based on socioeconomic status, geographic location, or demographic factors. Recently, access to AI tools has become a new dimension of the digital divide. The following image shows 24 hours of internet activity across the globel in 2012 (<url href="https://en.wikipedia.org/wiki/Carna_botnet">Wikipedia</url>).</p>
+    <p>The <term>digital divide</term> refers to the gap between those who have access to computers, the 
+      Internet, and other digital technology, and those who do not. This divide can be based on socioeconomic 
+      status, geographic location, or demographic factors. Recently, access to AI tools has become a new 
+      dimension of the digital divide. The following image shows 24 hours of internet activity across the 
+      world in 2012 (<url href="https://en.wikipedia.org/wiki/Carna_botnet">Wikipedia</url>).</p>
 
     <image source="_static/Unit4images/digitaldividemap.gif" alt="digital divide" width="80%"/>
 
@@ -320,7 +324,7 @@ myTests().main()
 
       <idx>unintended effects</idx>
 
-      <p>Digital techology has increased our productivity in many ways, but it also has social impacts beyond 
+      <p>Digital technology has increased our productivity in many ways, but it also has social impacts beyond 
         its intended purpose. For example, social media platforms were originally designed to connect people 
         and share information, but they have also been used to spread misinformation and influence public 
         opinion. Similarly, facial recognition technology was developed for security purposes, but it has 
@@ -460,7 +464,6 @@ myTests().main()
     <title>The Impacts of Technology Project</title>
 
     <p>In this project, you will select a computing innovation and explore the impacts of this innovation.</p>
-1
 
     <project label="technology-impact-project">
       <title>Technology Impact Project</title>
