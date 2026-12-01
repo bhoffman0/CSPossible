@@ -511,22 +511,7 @@
       </p>
     </note>
 
-    <note>
-      <title>4.3.B.7</title>
-      <p>
-        Malicious links can be disguised to look trustworthy, such as by using misleading text,
-        shortened URLs, or look-alike website addresses, leading users to fake pages or unsafe downloads.
-      </p>
-    </note>
-
-        <note>
-      <title>4.3.B.10</title>
-      <p>
-        Adversaries often focus on moments when users are rushed or confused such as with urgent
-        "account locked" messages. These situations increase the chance a user will click a link,
-        share information, or approve access without noticing warning signs.
-      </p>
-    </note>
+    
 
     <activity label="phishing-smart-home-device">
     <title>AP CSP Practice</title>
@@ -569,6 +554,23 @@
     </choice>
   </choices>
 </activity>
+
+<note>
+      <title>4.3.B.7</title>
+      <p>
+        Malicious links can be disguised to look trustworthy, such as by using misleading text,
+        shortened URLs, or look-alike website addresses, leading users to fake pages or unsafe downloads.
+      </p>
+    </note>
+
+        <note>
+      <title>4.3.B.10</title>
+      <p>
+        Adversaries often focus on moments when users are rushed or confused such as with urgent
+        "account locked" messages. These situations increase the chance a user will click a link,
+        share information, or approve access without noticing warning signs.
+      </p>
+    </note>
 
     <idx><h>POGIL group activity</h><h>phishing quiz</h></idx>
 
@@ -751,11 +753,12 @@
 
 <activity label="two-factor-authentication-mcq">
   <statement>
-    <p>Which of the following can be used for two-factor authentication (2FA) in addition to entering a password?</p>
+    <p>Which of the following can be used for two-factor authentication (2FA) in addition to entering a 
+      password?</p>
   </statement>
   <choices randomize="yes">
-    <choice>
-      <statement correct="yes">
+    <choice correct="yes">
+      <statement>
         <p>Entering a token that is emailed to you.</p>
       </statement>
       <feedback>
@@ -854,9 +857,9 @@
           </p>
           <ol>
             <li>Share the authentication methods used by your computer or your school account. 
-              Does it use MFA? If it does not use MFA, what could be
-              added to make it more secure? What is one thing you know and one
-              thing you have or are in this MFA method?
+              Does it use MFA? If it does, what is one thing you know and one
+              thing you have or are in this MFA method? If it does not use MFA, what could be
+              added to make it more secure? 
             </li>
             <li>How does MFA improve security compared to using just a password?
               If a user fell victim to a phishing attack and their password was stolen, 
@@ -878,8 +881,8 @@
   <p><term>Encryption</term> is used on the Internet every day to convert sensitive data like
       passwords and credit card numbers into an unreadable scrambled code that cannot be read by others. 
       For example, "john" might be encrypted to "k1w*kqz". If you see
-      <term>https</term> in a website's URL, it means that the data sent between your computer and the website 
-      is encrypted. The encrypted data is only decoded with a secret <term>key</term> when it reaches an authorized account using 
+      <term>https</term> instead of http in a website's URL, it means that the data sent between your computer and the website 
+      is encrypted. The s in https stands for "secure" or "safe". The encrypted data is only decoded with a secret <term>key</term> when it reaches an authorized account using 
       <term>decryption</term>. This is called <term>end-to-end encryption</term>. Watch the <url href="https://www.youtube.com/watch?v=ZghMPWGXexs">video</url>
     below to learn more about encryption:</p>
 
@@ -983,10 +986,11 @@
   <subsection xml:id="cyber-project">
     <title>Cybersecurity Project</title>
          
-    <idx><h>projects</h><h>cybersecurity</h></idx>
-    <idx><h>POGIL group activity</h><h>cyber project</h></idx>
+    <idx><h>projects</h><h>cybersecurity project</h></idx>
+    <idx><h>POGIL group activity</h><h>cybersecurity project</h></idx>
+    <idx><h>unplugged</h><h>cybersecurity project</h></idx>
 
-    <activity label="cyber-project-activity">
+    <project label="cyber-project-activity">
       <title>Cybersecurity Project</title>
       <statement>
         <p>In groups or individually, Investigate a famous or recent malware, hacking, 
@@ -1000,7 +1004,7 @@
           </ol>
       </statement>
       <response/> 
-      </activity>
+    </project>
 
   </subsection>
 

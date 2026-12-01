@@ -4,7 +4,7 @@
   <time minutes="45" />
   <title>Effects of Technology</title>
 
-  <idx>effects-of-technology</idx>
+  <idx>technology effects</idx>
   <introduction>
     <p>Quick Links:
       <xref text="global" ref="benefits-harms, digital-divide, unintended-impacts, project-impacts,
@@ -23,8 +23,8 @@
   <subsection xml:id="benefits-harms">
     <title>Beneficial and Harmful Effects of Technology</title>
 
-    <idx>benefits</idx>
-    <idx>harms</idx>
+    <idx>technology benefits</idx>
+    <idx>technology harms</idx>
 
     <p>Technology has changed the world and our lives in many ways.
       It has made our lives easier and better, but it has also created
@@ -201,7 +201,7 @@ myTests().main()
       Internet, and other digital technology, and those who do not. This divide can be based on socioeconomic 
       status, geographic location, or demographic factors. Recently, access to AI tools has become a new 
       dimension of the digital divide. The following image shows 24 hours of internet activity across the 
-      world in 2012 (<url href="https://en.wikipedia.org/wiki/Carna_botnet">Wikipedia</url>).</p>
+      world in 2012 (<url href="https://en.wikipedia.org/wiki/Carna_botnet">Wikipedia</url>). Which areas of the world are lit up with internet activity in the image below? Which areas of the world remain dark with no internet activity? </p>
 
     <image source="_static/Unit4images/digitaldividemap.gif" alt="digital divide" width="80%"/>
 
@@ -463,10 +463,15 @@ myTests().main()
   <subsection xml:id="project-impacts">
     <title>The Impacts of Technology Project</title>
 
-    <p>In this project, you will select a computing innovation and explore the impacts of this innovation.</p>
+    <idx><h>unplugged</h><h>technology impacts</h></idx>
+    <idx><h>projects</h><h>technology impacts</h></idx>
+     <idx><h>POGIL group activity</h><h>technology impacts</h></idx>
+
+    <p>In this project, you will select a computing innovation and explore 
+      the impacts of this innovation.</p>
 
     <project label="technology-impact-project">
-      <title>Technology Impact Project</title>
+      <title>Technology Impacts Project</title>
       <statement>
         <p>In groups or individually, choose a computing innovation or technology like smartphones, 
           self-driving cars, social media, generative AI, facial recognition, or another technology of your choice,

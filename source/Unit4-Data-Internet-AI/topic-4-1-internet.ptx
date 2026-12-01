@@ -8,7 +8,7 @@
   <introduction>
     <p>Quick Links:
       <xref text="global" ref="internet, protocols, network, packets,
-       LOs-4-1, vocab-4-1"/>
+       packet-project, LOs-4-1, vocab-4-1"/>
     </p>
     <p>
       The Internet has had a huge impact on society, enabling people to communicate, share information, and access services, 
@@ -982,7 +982,9 @@
   </choices>
 </activity>
 
-
+</subsection>
+<subsection xml:id="packet-project">
+  <title>Packet Routing Project</title>
 
     <p>Our final activity will be simulating packet routing. We will act out the <term>TCP/IP Model</term>
     which describes how data is packaged through four layers: Application, Transport, Network, and Link, as shown below.
