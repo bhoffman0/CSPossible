@@ -640,7 +640,9 @@ from unittest.gui import TestCaseGui
 class myTests(TestCaseGui):
   def testOne(self):     
       self.assertIn("[1,3,1,1]", self.getEditorText().replace(" ", ""), "Bananas should have a weight of 3 and other fruits 1.")        
-      self.assertIn("banana", self.getOutput(), "Bananas should be chosen more often than other fruits.")
+      # The fruits are random, so a correct program does not always choose a banana.
+      output = self.getOutput()
+      self.assertTrue("apple" in output or "banana" in output or "mango" in output, "Print the chosen fruits.")
 
 myTests().main()
       </tests>
