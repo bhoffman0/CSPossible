@@ -434,7 +434,7 @@ myTests().main()
     </p>
     <p>Try the following <url href="https://minimax-visualizer.vercel.app/">Tic Tac Toe Minimax visualizer</url>
     Slide the speed bar to the right, and make 2 moves to then see the AI explore all possible moves. 
-    For example, the following image shows the 3 possible moves for X where the left most move leads to a win along the diagonal. </p>
+    For example, the following image shows the 3 possible moves for X where the leftmost move leads to a win along the diagonal. </p>
     <image source="_static/Unit4images/xwins.png" alt="Minimax 3 X moves" width="60%" />
   
 
@@ -512,9 +512,9 @@ myTests().main()
      <p>Most of the code we have written so far is deterministic, in that the same input will always produce 
       the same output. But games are often more fun if they have some element of unpredictability which
       can be added with random moves. <term>Probabilistic algorithms</term> make decisions based on
-      probabilities or random numbers, instead of following a fixed set of rules. For example, a probabilistic 
+      probabilities or random numbers, instead of following a deterministic set of rules. For example, a probabilistic 
       tic-tac-toe AI might choose its next move randomly or make a <term>best-guess</term> for the best move  
-      using probabilities or the likelihood of that move leading to a win learned, 
+      using probabilities or the likelihood of that move leading to a win in its training, 
       rather than always trying squares in a fixed order. This can make the AI's behavior less predictable and 
       more challenging for human players.
     </p>
@@ -1153,6 +1153,8 @@ myTests().main()
       </p>
     </note>
     
+    <idx><h>AI use</h><h>compare chatbots</h></idx>
+
     <activity xml:id="compare-chatbots">
       <statement>
         <p>
@@ -1350,6 +1352,8 @@ myTests().main()
       </p>
     </note>
   
+     <idx><h>AI use</h><h>compare rule-based and data-driven AI</h></idx>
+
     <activity xml:id="compare-ai-systems">
       <statement>
         <p>Compare a rule-based deterministic AI system <url href="https://www.wolframalpha.com/">Wolfram 
@@ -1357,15 +1361,14 @@ myTests().main()
         <url href="https://gemini.google.com/">Gemini</url> or <url href="https://chatgpt.com/">ChatGPT</url>.
         Bots like ChatGPT were really bad at math at first, but they have improved a lot with more training 
         data and better algorithms.
-        Ask both bots how to solve the equation "x + 4 = 2x + 1".
         </p>
-        <ul>
-          <li>Which bot's answer do you prefer?</li>
+        <ol>
+          <li>Ask both bots how to solve the equation "x + 4 = 2x + 1". Which bot's answer do you prefer?</li>
           <li>Ask the bots the exact same question again. Which bot is deterministic (providing the exact 
             same answer for the same input)?</li>
           <li>Which bot is easier to evaluate if it is giving the correct responses?</li>
           <li>Which bot would you trust more in general to provide a correct answer for a math problem?</li>
-        </ul> 
+        </ol> 
       </statement>
       <response/>
     </activity>
@@ -1632,7 +1635,7 @@ def expert(activity, space):
 
 
 # MAIN PROGRAM
-print("      PET EXPERT SYSTEM")
+print("PET EXPERT SYSTEM")
 print("Let's find a pet that might be right for you!")
 
 # Collect information from the user
@@ -1694,7 +1697,7 @@ myTests().main()
       <statement>
         <p>Consider the <c>expert()</c> function that you wrote above. 
           In order to test your program, write a procedure call with specific arguments
-          that your procedure will accept that will produce a correct 
+          that your procedure will accept and that will produce a correct 
           response. Explain the response. Write another procedure call with 
           specific arguments that your procedure will accept but will 
           cause your procedure to behave incorrectly. Explain 
