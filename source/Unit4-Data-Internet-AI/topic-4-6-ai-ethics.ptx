@@ -437,9 +437,43 @@
   </subsection>
 
   <subsection xml:id="ai-impacts">
-    <title>Social Impacts of AI</title>
+    <title>Negative Impacts of AI</title>
 
-  <note>
+     <p>
+      AI has the potential to increase productivity and to help solve world problems such as 
+      hunger, illness, global warming, etc.  
+      However, there are also many negative impacts of AI and robotic automation on society, such 
+      as job displacement, wealth inequality, social disruption, environmental impacts, cybersecurity risks,
+       existential threats, etc.
+      These are serious issues that society and our governments will need to address as AI becomes more widespread.
+     </p> 
+
+      <p>
+      We have experienced large shifts in employment due to technological advances in the past that we can learn from. We may be at the start of the world's 5th industrial revolution. 
+      </p>
+      <image source="_static/Unit4images/industrial-revolutions.png" alt="Industrial Revolutions" width="90%" />
+      <p>
+      The invention of the steam engine and the first industrial revolution replaced many manual labor jobs, but it also created new jobs in factories, transportation, etc. 
+      In the 1900s, around 40% of the U.S. workforce were farmers, but currently less 
+      than 1% are farmers, but we still grow enough to feed our population by using tractors, mechanical 
+      planters, harvesters, etc. instead of human labor. 
+      Now, many factory jobs are being automated and replaced by machines and robots at a rapid pace. Society 
+      welcomes some of these changes that improve the economy and replace dangerous, repetitive, low-paid jobs 
+      by automation as long as workers can be reskilled and find better jobs. 
+      </p>
+
+      <p>The rise of Generative AI has created a new wave of concern about job displacement, since 
+        many well-paid office jobs that require writing, coding, or design skills can now be done by AI.
+        Entry-level coding jobs have seen a significant decrease in demand since the rise of AI coding tools. 
+        However, there are also new jobs being created such as AI Engineer, Data Engineer, ML Engineer, AI Auditor, Robotics Engineer, etc.
+        Watch the <url href="https://www.youtube.com/watch?v=RNGjQrCJXDQ">video</url> below about the impacts 
+        of AI on jobs and the economy. 
+            </p>
+
+      <video youtube="RNGjQrCJXDQ" label="video-AI-job-displacement"
+      />
+
+    <note>
       <title>4.6.B.6</title>
       <p>
         AI can reshape work and economic systems by changing the cost, speed, and quality of tasks.
@@ -447,6 +481,38 @@
         to job displacement or changes in wages and working conditions.
       </p>
     </note>
+
+      <activity label="ai-job-displacement">
+        <title>AI Job Displacement Discussion</title>
+        <statement>
+          <ol>
+            <li>Find a link online of a recent example of AI, robotics, or automation replacing or transforming a job. Post the link and describe it. What task was automated? What new human roles (if any) were created?  </li>
+            <li>Explore giving a Generative AI tool like Gemini or ChatGPT a task related to something done in 
+              the workforce (e.g. compose a work email, write some code, cybersecurity tasks, etc.). What did 
+              it do well? Did you notice any errors, biases, or limitations? Would you trust it in a real 
+              workplace setting? How do you think generative AI will help or hinder humans?
+          </li>
+            <li>As AI and robotic automation increases, do you think companies or governments should have an 
+              ethical responsibility to support or re-train people whose jobs disappear? Discuss who has the 
+              ethical responsibility if any, and propose one concrete policy for companies or governments (e.g., 
+              retraining, limits on companies using automation, Universal Basic Income, etc) and discuss 
+              its limitations.
+              </li>
+       </ol>
+        </statement>
+        <response/>
+      </activity>
+
+
+
+    <p>Another concern is how AI can be used by humans for harmful purposes, such as spreading misinformation, 
+       manipulating public opinion, or conducting cyberattacks. <term>Deepfakes</term> and <term>synthetic 
+      media</term> where videos or images are created or manipulated have become so good that they are 
+      difficult to distinguish from reality. European Union laws that went into effect in 2026 require
+      clear labeling and machine-readable marking for synthetic media and deepfakes. These changes 
+      are still in progress and difficult to enforce. The rise of social media has made it easier for 
+      for misinformation and synthetic content to spread. Training with copyrighted data and bias in data will be 
+      discussed in the next lesson.</p>
 
     <note>
       <title>4.6.B.7</title>
@@ -457,6 +523,86 @@
       </p>
     </note>
 
+  <activity label="ai-impacts-culture-communication">
+  <statement>
+    <p>
+      A social media platform uses an AI system to recommend
+      posts and videos to users. The system is designed to
+      maximize user engagement and time spent on the platform, so it frequently recommends
+      content that receives many likes, comments, and shares.
+    </p>
+    <p>
+      Which is a possible broader impact of this system?
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice>
+      <statement>
+      <p>
+        The system ensures that users see a balanced range
+        of viewpoints because it recommends popular content.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Popularity does not necessarily indicate that content
+          represents a balanced range of viewpoints.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="true">
+      <statement><p>
+        The system may influence what people see and discuss
+        by giving greater visibility to content that generates
+        engagement, including misinformation or extreme viewpoints.
+      </p>
+      </statement> 
+      <feedback>
+        <p>
+          Recommendation systems can shape communication and
+          culture by influencing which content receives attention
+          and spreads widely.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement><p>
+        The system prevents misinformation because it prioritizes
+        content that is popular and widely shared.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Engagement does not guarantee that information is
+          accurate or trustworthy. Misleading content can also
+          attract attention.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement><p>
+        The system only affects individual users and cannot
+        influence broader communication patterns.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          When widely used, recommendation systems can influence
+          what large groups of people see, share, and consider
+          important or trustworthy.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
+
+    <p>The environmental impact of AI is also a growing concern. As AI systems become more prevalent, their 
+      energy consumption and the resources required for their operation are increasing. Many communities
+    are fighting back against data centers being built in their areas. Chinese AI companies have shown that it 
+    is possible to develop AI systems that require less training and less resources. As the technology 
+    improves, the environmental impact may decrease if companies adopt more sustainable practices, due to
+    societal or government pressure. 
+  </p>
     <note>
       <title>4.6.B.8</title>
       <p>
@@ -465,7 +611,89 @@
       </p>
     </note>
 
+    <activity label="ai-impacts-environment">
+  <statement>
+    <p>
+      A technology company builds a large data center to support
+      its AI services. 
+      Which of the following are potential direct environmental impacts
+      of the data center? Select all that apply.
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="true">
+      <statement>
+      <p>
+        Increased energy consumption
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Data centers require substantial electricity. When
+          that electricity comes from fossil fuels, it can
+          contribute to greenhouse gas emissions.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="true">
+      <statement>
+      <p>
+        Increased water consumption 
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Many data centers use water in cooling systems,
+          which can place additional demands on local water
+          resources.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="true">
+      <statement>
+      <p>
+        Increased demand for computer hardware
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Data centers require physical servers and other
+          hardware, which can increase demand for materials
+          and contribute to electronic waste.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+      <p>
+        Increased air pollution
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Data centers themselves do not directly produce air
+          pollution, but the energy they consume may contribute
+          to air pollution if it comes from fossil fuel sources.
+        </p>
+      </feedback>
+    </choice>
+       <choice>
+      <statement>
+      <p>
+        Increased trash and human waste
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Data centers do not employ a lot of people, so they do not directly produce significant amounts of trash and human waste.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
+
   </subsection>
+  
   <subsection xml:id="ethical-matrix">
     <title>Analyzing AI Impacts: Ethical Matrix</title>
    
