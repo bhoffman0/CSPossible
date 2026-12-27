@@ -439,6 +439,11 @@
   <subsection xml:id="ai-impacts">
     <title>Negative Impacts of AI</title>
 
+    <idx><h>AI</h><h>negative impacts</h></idx>
+    <idx><h>AI</h><h>job displacement</h></idx>
+    <idx><h>AI</h><h>social impacts</h></idx>
+    <idx><h>AI</h><h>environmental impacts</h></idx>
+
      <p>
       AI has the potential to increase productivity and to help solve world problems such as 
       hunger, illness, global warming, etc.  
@@ -482,6 +487,8 @@
       </p>
     </note>
 
+     <idx><h>AI use</h><h>chatbot work task</h></idx>
+     
       <activity label="ai-job-displacement">
         <title>AI Job Displacement Discussion</title>
         <statement>
@@ -502,8 +509,6 @@
         </statement>
         <response/>
       </activity>
-
-
 
     <p>Another concern is how AI can be used by humans for harmful purposes, such as spreading misinformation, 
        manipulating public opinion, or conducting cyberattacks. <term>Deepfakes</term> and <term>synthetic 
@@ -691,6 +696,15 @@
     </choice>
   </choices>
 </activity>
+
+<activity label="ai-other-impacts">
+ <statement>
+  What other concerns do you have about AI? 
+  Find a recent news article link about this concern and summarize it. 
+  How do you think society should address this concern?
+ </statement>
+  <response/>
+  </activity>
 
   </subsection>
   
