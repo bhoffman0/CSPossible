@@ -4,30 +4,177 @@
   <time minutes="90" />
   <title>Ethics and Effects of AI</title>
 
-  <idx>ai-ethics-effects</idx>
+  <idx><h>AI</h><h>ethics</h></idx>
+  <idx><h>AI</h><h>effects</h></idx>
+   <idx><h>AI</h><h>impacts</h></idx>
+
   <introduction>
     <p>Quick Links:
-      <xref text="global" ref="ethical-design-evaluation, ai-society-economy-culture,
+      <xref text="global" ref="ethical-design, ai-impacts,
       LOs-4-6, vocab-4-6"/>
     </p>
+    
     <p>
-      In this topic, we evaluate AI systems with ethical design criteria and explain
-      how AI impacts society, the economy, and culture.
+      
+      As AI use becomes more widespread, ethical oversight becomes increasingly important. In this topic, we evaluate AI systems with ethical design criteria and explain
+      how AI impacts society, the economy, and culture. Watch the <url href="https://www.youtube.com/watch?v=zNxw5gJtHLc">video</url> below about the impacts of AI and the importance of ethics. 
     </p>
+        <video youtube="zNxw5gJtHLc" label="codeAI" /> 
+
   </introduction>
 
-  <subsection xml:id="ethical-design-evaluation">
+  <subsection xml:id="ethical-design">
     <title>Evaluating AI with Ethical Design Criteria</title>
+
+      <idx><h>AI</h><h>ethical design criteria</h></idx>
+      <idx>accountability</idx>
+      <idx>privacy</idx>
+
+    <p>
+      How can we evaluate AI systems to ensure they are ethical and safe for society? 
+      Laws have not yet caught up with the rapid development of AI, but ethical guidelines have been developed by organizations such as 
+      the <url href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics">UN 10 core principles for AI ethics</url> and the <url href="https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai">European Union AI Act guidelines for trustworthy AI</url>. 
+      The <url href="https://artificialintelligenceact.eu/high-level-summary/">European Union AI Act</url>
+      is the world's first law regulating AI, with companies operating in Europe required to reach full 
+      compliance by 2028.  
+      The EU AI Act bans certain AI systems that are considered high risk, such as those that manipulate human 
+      behavior or exploit vulnerabilities of specific groups or nonconsensual situations. It also requires 
+      transparency and accountability 
+      for AI systems that are used in high-risk areas such as healthcare, law enforcement, and employment.
+      Here are five <term>ethical design criteria</term> based on the UN and EU guidelines that can be used to 
+      evaluate AI systems:
+    </p>
+    <ul><li><term>Fairness</term>: Does the AI system treat all 
+      users equitably without bias against any group?
+    </li>
+      <li><term>Transparency</term>: Is the AI system's decision-making process clear and understandable to users?
+      </li>
+      <li><term>Privacy</term>: Does the AI system protect the personal data of users?
+      </li>
+      <li><term>Safety</term>: Does the AI system protect users, society, and the environment from harm? 
+      </li>
+      <li><term>Accountability</term>: Who is responsible for the actions and potential harm from the AI system? </li>
+    </ul>
+  
+    <image source="_static/Unit4images/responsible-AI-EC-council.jpg" alt="Responsible AI EC Council" width="90%" />  
 
     <note>
       <title>4.6.A.1</title>
       <p>
-        Ethical design uses criteria to evaluate AI systems, including fairness,
+        <term>Ethical design</term> uses criteria to evaluate AI systems, including fairness,
         transparency, privacy, safety, and accountability. Developers use these criteria
         to guide choices about data, model behavior, user experience, and safeguards.
       </p>
     </note>
 
+     <note>
+      <title>4.6.A.6</title>
+      <p>
+        To evaluate an AI system, people apply ethical design criteria by asking questions such as:
+        Is the system fair across different users and contexts? Is it transparent about when it is
+        used and what it is doing? Does it minimize data collection and protect privacy? Who is
+        responsible when it fails? What protections reduce harm?
+      </p>
+    </note>
+    
+<activity label="matching-ai-ethical-design-criteria">
+  <title>Ethical Design Criteria</title>
+  <statement>
+    <p>
+      Match each example of an AI system with the ethical design
+      criterion that it may be violating.
+    </p>
+  </statement>
+  <feedback>
+    <p>
+      Responsible AI design involves considering several ethical
+      criteria. Fairness means treating people equitably.
+      Transparency means making it clear when and how AI is being
+      used. Privacy means protecting personal information.
+      Safety means preventing harm to people. Accountability
+      means ensuring that someone is responsible for the actions
+      and decisions of an AI system.
+    </p>
+    <p>
+      An AI system may raise concerns about more than one ethical
+      criterion, but each example highlights one primary concern.
+    </p>
+  </feedback>
+  <cardsort>
+    <match>
+      <premise>
+        A company randomly assigns customers to either an AI or human agent to answer their questions without informing the customers.
+      </premise>
+      <response>Transparency</response>
+    </match>
+
+    <match>
+      <premise>
+        A company uses customers' location information, browsing history, and personal details to train its AI
+        system.
+      </premise>
+      <response>Privacy</response>
+    </match>
+
+    <match>
+      <premise>
+        A police department uses an AI system to predict which people are likely to commit crimes, based on
+        historical arrest data. </premise>
+      <response>Fairness</response>
+    </match>
+
+    <match>
+      <premise>
+        An AI medical assistant recommends potentially harmful treatment. 
+      </premise>
+      <response>Safety</response>
+    </match>
+
+    <match>
+      <premise>
+        A self-driving car causes a minor car accident, but it's not clear who is responsible for the damages.
+      </premise>
+      <response>Accountability</response>
+    </match>
+  </cardsort>
+</activity>
+
+<activity label="ai-ethics-discussion">
+<title>Case Study: AI Tracking of Students</title>
+  <statement>
+    <p>
+    What if your school district was considering an AI system to track student performance and predict which 
+    students are at risk of failing? The system would:
+    </p>
+    <ul>
+      <li>Analyze student attendance, grades, and assignment submissions.</li>
+      <li>Predict which students are at risk of failing.</li>
+      <li>Alert teachers and counselors when a student needs help.</li>
+      <li>Recommend interventions.</li>
+    </ul>
+    <p>Discuss and answer the following questions:</p>
+    <ol>
+      <li>What are the potential benefits of using this AI system?</li>
+      <li>What are the potential risks of using this AI system?</li>
+      <li>Consider the ethical criteria of Fairness and Privacy.
+        Are there any concerns about how this system or the school might treat students differently based on 
+        their background or personal information? Could there be false positives? Are there privacy concerns 
+        about how student data is collected, stored, and used? 
+      </li>
+      <li>Consider the ethical criteria of Safety, Transparency, and Accountability.
+         Should students and parents know that the system is making predictions about them?
+         Who gets to see those predictions?
+         Who is responsible if the system causes harm?
+      </li>
+      <li>What safeguards could be put in place to address these concerns?</li>
+    </ol>
+</statement>
+<response/>
+</activity>
+
+<p>Evidence such as documentation and testing make sure an AI system is meeting ethical design criteria. 
+  For example, the EU AI Act provides an <url href="https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/">online compliance checker</url>. Most AI tools have usage and privacy policies. For example, Gemini AI has a <url href="https://gemini.google/policy-guidelines/">list of restricted activities</url> and a <url href="https://support.google.com/gemini/answer/13594961?hl=en">privacy policy</url>. Educational accounts usually have stricter privacy policies than personal accounts, where any shared data can be used to train AI models or to generate customized advertisements. 
+</p>
     <note>
       <title>4.6.A.2</title>
       <p>
@@ -35,24 +182,6 @@
         criteria. Methods include testing performance across different groups and contexts,
         reviewing how data is collected and used, observing users to identify confusion or
         barriers, and examining how the system's outputs are used in decision making.
-      </p>
-    </note>
-
-    <note>
-      <title>4.6.A.3</title>
-      <p>
-        Ethical design often involves trade-offs, such as how personalization can conflict
-        with privacy. Developers should document decisions, explain constraints, and choose
-        designs that reduce risk and protect users.
-      </p>
-    </note>
-
-    <note>
-      <title>4.6.A.4</title>
-      <p>
-        Developers assess impacts before deployment and revise designs based on user feedback,
-        then continue monitoring after release because real-world use can reveal new issues or
-        model drift.
       </p>
     </note>
 
@@ -65,16 +194,169 @@
       </p>
     </note>
 
+<activity label="matching-ai-ethical-evidence">
+  <title>Evidence for Ethical Design Criteria</title>
+  <statement>
+    <p>
+      Developers collect evidence to determine whether an AI
+      system meets ethical design criteria. Match each type of
+      evidence with the ethical criterion it helps evaluate.
+    </p>
+  </statement>
+  <feedback>
+    <p>
+      Developers need evidence to evaluate whether an AI system
+      is designed and used responsibly. They can compare system
+      performance across different groups to evaluate fairness,
+      examine data collection practices to evaluate privacy,
+      observe users to evaluate transparency, test for harmful
+      outcomes to evaluate safety, and examine how decisions
+      are made and who is responsible to evaluate accountability.
+    </p>
+
+  </feedback>
+  <cardsort>
+    <match>
+      <premise>
+       Performance tests of an AI system across different groups of users and contexts.
+      </premise>
+      <response>Fairness</response>
+    </match>
+
+    <match>
+      <premise>
+        Documentation of the AI system's data collection practices and uses of personal information.
+      </premise>
+      <response>Privacy</response>
+    </match>
+
+    <match>
+      <premise>
+        Documentation of how the AI system works, what data it uses, and how it makes decisions.
+      </premise>
+      <response>Transparency</response>
+    </match>
+
+    <match>
+      <premise>
+       Performance tests of whether the AI system's outputs could cause harm to users or society.
+      </premise>
+      <response>Safety</response>
+    </match>
+
+    <match>
+      <premise>
+        Documentation of the decision-making process and who is responsible for actions of an AI system.
+      </premise>
+      <response>Accountability</response>
+    </match>
+  </cardsort>
+</activity>
+
+<activity label="ai-privacy">
+  <title>AI Privacy and Data Collection</title>
+  <statement>
+    <p>
+      As AI chat tools improve, users are forming connections and sharing more personal information 
+      with them. This raises important questions about privacy and data protection. 
+      Explore the <url href="https://support.google.com/gemini/answer/13594961">Gemini Apps Privacy Hub</url> (and if you have a Gemini account <url href="https://myactivity.google.com/product/gemini">https://myactivity.google.com/product/gemini</url>) to answer the following questions:
+    </p>
+<ol>
+  <li>Does Gemini collect and store the prompts that you type into the chat?</li>
+  <li>How long does Gemini keep your data?</li>
+  <li>Will your data be used to train other AI models?</li>
+  <li>Do humans at Google or your organiation have access to your data?</li>
+  <li>What concerns do you have about this privacy policy?</li>
+</ol> 
+</statement>
+<response/>
+</activity>
+
+<p>When designing software, developers often find trade-offs between protecting data privacy and providing 
+  useful features. For example, a chatbot might be more useful if it can remember previous conversations 
+  and information about the user, but 
+  this could raise privacy concerns if the data is not properly protected.</p>
     <note>
-      <title>4.6.A.6</title>
+      <title>4.6.A.3</title>
       <p>
-        To evaluate an AI system, people apply ethical design criteria by asking questions such as:
-        Is the system fair across different users and contexts? Is it transparent about when it is
-        used and what it is doing? Does it minimize data collection and protect privacy? Who is
-        responsible when it fails? What protections reduce harm?
+        Ethical design often involves trade-offs, such as how personalization can conflict
+        with privacy. Developers should document decisions, explain constraints, and choose
+        designs that reduce risk and protect users.
       </p>
     </note>
 
+<activity label="ai-privacy-mcq">
+  <statement>
+    <p>
+      A music streaming service uses AI to recommend songs
+      based on users' listening histories. Which design decision should the developers choose?
+    </p>
+  </statement>
+    <choices randomize="yes">
+    <choice>
+      <statement>
+      <p>
+        Collect detailed information about users to maximize
+        the personalization of recommendations.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          This approach prioritizes personalization but may
+          collect more personal information than users want
+          to share.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+        Collect only basic information needed to provide
+        recommendations.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          This approach limits data collection and protects
+          privacy, but it does not give users a choice about
+          the level of personalization.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="true">
+      <statement>
+        <p>
+        Allow users choose how much personal information they
+        share and adjust their personalization settings.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          This approach gives users meaningful control over
+          the balance between personalization and privacy.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+        Collect listening history to personalize recommendations,
+        but allow users to delete their listening history at any time. 
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          This approach gives users some control, but it does not
+          provide a clear choice about how much data is collected
+          or how it is used.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
+
+<p>Developers of software should use ethical design criteria to reduce harm and revise their products
+  before, during, and after release of their software.</p>
     <note>
       <title>4.6.A.7</title>
       <p>
@@ -83,11 +365,80 @@
         groups, or giving users meaningful control like the ability to opt out or adjust settings.
       </p>
     </note>
+
+    <note>
+      <title>4.6.A.4</title>
+      <p>
+        Developers assess impacts before deployment and revise designs based on user feedback,
+        then continue monitoring after release because real-world use can reveal new issues or
+        model drift.
+      </p>
+    </note>
+
+<activity label="matching-ai-risk-reductions">
+  <statement>
+    <p>
+      Match each design change with the ethical concern it
+      could help reduce.
+    </p>
+  </statement>
+  <feedback>
+    <p>
+      Developers can reduce ethical risks through changes
+      such as improving disclosure, collecting less personal
+      information, adding human review, testing across different
+      groups, and giving users more control over how a system
+      is used.
+    </p>
+  </feedback>
+  <cardsort>
+    <match>
+      <premise>
+        Improve disclosure by clearly informing users when
+        they are interacting with AI.
+      </premise>
+      <response>
+        Users do not realize that they are interacting with
+        an AI chatbot rather than a human.
+      </response>
+    </match>
+    <match>
+      <premise>
+        Add user controls for the amount of personal information collected
+        and stored.
+      </premise>
+      <response>
+        An AI application collects personal information that
+        is not necessary for its intended purpose.
+      </response>
+    </match>
+    <match>
+      <premise>
+        Add human review for high-risk decisions.
+      </premise>
+      <response>
+        An AI system makes recommendations that could have
+        serious consequences for people's lives.
+      </response>
+    </match>
+    <match>
+      <premise>
+        Expand testing across different groups and contexts.
+      </premise>
+      <response>
+        An AI system performs well in testing with one group
+        but has not been adequately tested with other groups.
+      </response>
+    </match>
+  </cardsort>
+</activity>
+
   </subsection>
 
-  <subsection xml:id="ai-society-economy-culture">
+  <subsection xml:id="ai-impacts">
     <title>How AI Impacts Society, Economy, and Culture</title>
 
+  
     <note>
       <title>4.6.B.1</title>
       <p>
