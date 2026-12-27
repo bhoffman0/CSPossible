@@ -35,8 +35,8 @@
       Laws have not yet caught up with the rapid development of AI, but ethical guidelines have been developed by organizations such as 
       the <url href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics">UN 10 core principles for AI ethics</url> and the <url href="https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai">European Union AI Act guidelines for trustworthy AI</url>. 
       The <url href="https://artificialintelligenceact.eu/high-level-summary/">European Union AI Act</url>
-      is the world's first law regulating AI, with companies operating in Europe required to reach full 
-      compliance by 2028.  
+      is the world's first law regulating AI, with AI companies required to reach full 
+      compliance by 2028 if they are used in Europe.  
       The EU AI Act bans certain AI systems that are considered high risk, such as those that manipulate human 
       behavior or exploit vulnerabilities of specific groups or nonconsensual situations. It also requires 
       transparency and accountability 
@@ -105,7 +105,7 @@
       <premise>
         A company randomly assigns customers to either an AI or human agent to answer their questions without informing the customers.
       </premise>
-      <response>Transparency</response>
+      <response>Transparency Concern</response>
     </match>
 
     <match>
@@ -113,28 +113,28 @@
         A company uses customers' location information, browsing history, and personal details to train its AI
         system.
       </premise>
-      <response>Privacy</response>
+      <response>Privacy Concern</response>
     </match>
 
     <match>
       <premise>
         A police department uses an AI system to predict which people are likely to commit crimes, based on
         historical arrest data. </premise>
-      <response>Fairness</response>
+      <response>Fairness Concern</response>
     </match>
 
     <match>
       <premise>
         An AI medical assistant recommends potentially harmful treatment. 
       </premise>
-      <response>Safety</response>
+      <response>Safety Concern</response>
     </match>
 
     <match>
       <premise>
         A self-driving car causes a minor car accident, but it's not clear who is responsible for the damages.
       </premise>
-      <response>Accountability</response>
+      <response>Accountability Concern</response>
     </match>
   </cardsort>
 </activity>
@@ -143,7 +143,7 @@
 <title>Case Study: AI Tracking of Students</title>
   <statement>
     <p>
-    What if your school district was considering an AI system to track student performance and predict which 
+    What if your school was considering an AI system to track student performance and predict which 
     students are at risk of failing? The system would:
     </p>
     <ul>
@@ -156,17 +156,17 @@
     <ol>
       <li>What are the potential benefits of using this AI system?</li>
       <li>What are the potential risks of using this AI system?</li>
-      <li>Consider the ethical criteria of Fairness and Privacy.
-        Are there any concerns about how this system or the school might treat students differently based on 
-        their background or personal information? Could there be false positives? Are there privacy concerns 
+      <li>Consider the ethical criteria of privacy and fairness. Are there privacy concerns 
         about how student data is collected, stored, and used? 
+        Are there concerns about how this system or the school might treat students differently based on 
+        their background or personal information? Could there be false positives? 
       </li>
-      <li>Consider the ethical criteria of Safety, Transparency, and Accountability.
+      <li>Consider the ethical criteria of transparency, safety, and accountability.
          Should students and parents know that the system is making predictions about them?
          Who gets to see those predictions?
          Who is responsible if the system causes harm?
       </li>
-      <li>What safeguards could be put in place to address these concerns?</li>
+      <li>What safeguards could be put in place to reduce some of these risks?</li>
     </ol>
 </statement>
 <response/>
@@ -220,35 +220,35 @@
       <premise>
        Performance tests of an AI system across different groups of users and contexts.
       </premise>
-      <response>Fairness</response>
+      <response>Fairness Evidence</response>
     </match>
 
     <match>
       <premise>
         Documentation of the AI system's data collection practices and uses of personal information.
       </premise>
-      <response>Privacy</response>
+      <response>Privacy Evidence</response>
     </match>
 
     <match>
       <premise>
         Documentation of how the AI system works, what data it uses, and how it makes decisions.
       </premise>
-      <response>Transparency</response>
+      <response>Transparency Evidence</response>
     </match>
 
     <match>
       <premise>
        Performance tests of whether the AI system's outputs could cause harm to users or society.
       </premise>
-      <response>Safety</response>
+      <response>Safety Evidence</response>
     </match>
 
     <match>
       <premise>
         Documentation of the decision-making process and who is responsible for actions of an AI system.
       </premise>
-      <response>Accountability</response>
+      <response>Accountability Evidence</response>
     </match>
   </cardsort>
 </activity>
@@ -376,6 +376,7 @@
     </note>
 
 <activity label="matching-ai-risk-reductions">
+  <title>Reducing AI Risks</title>
   <statement>
     <p>
       Match each design change with the ethical concern it
