@@ -34,7 +34,7 @@
 
      <p>
      In this topic, we will compare rule-based AI systems and data-trained AI models to understand their strengths 
-     and limitations. We will develop AI algorithms and code using both AI systems, but this topic will mostly focus on classic rule-based AI. The next topic will focus 
+     and limitations. We will develop AI algorithms and code using both AI systems, but this topic will mostly focus on classic rule-based AI. Lesson 4.7 will focus 
      on machine learning algorithms for data-trained AI systems.
     </p>
   </introduction>
@@ -1568,22 +1568,22 @@ myTests().main()
   </subsection>
 
   <subsection xml:id="expert-system-project">
-    <title>Coding Challenge: Expert System</title>
+    <title>Coding Challenge: AI Expert System</title>
 
     <idx><h>coding challenge</h><h>expert system</h></idx>
     <idx><h>projects</h><h>expert system</h></idx>
 
     <p>
-      In this project, you will create an expert system that uses a rule-based approach to make
+      In this project, you will create an AI expert system that uses a rule-based approach to make
       decisions or provide recommendations. You will define a set of rules based on expert knowledge
       in a specific domain and implement them in a program that can interact with users to gather
-      information and provide outputs based on the rules.
+      information and provide outputs based on the rules. This would also be an excellent AP CSP Create Project.
     </p>
 
     <p>The following code is a simple expert system that recommends pets depending on your activity level and 
       your housing space. It has 3 parallel lists to represent a knowledge base about pets and what they require. Try running the program to try it out. </p>
 
-       <image source="_static/Unit4images/pets.png" alt="Four pets" width="80%" />
+       <image source="_static/Unit4images/pets.png" alt="Four pets" width="70%" />
 
       <p>Then, design your own expert system in a domain of your choice. For example, you could
         design an expert system that recommends different video games, movies, musical artists, books, or
@@ -1596,8 +1596,9 @@ myTests().main()
       <statement>
         <p>Change the program below to your own chosen domain (e.g., video game, movie, vacation 
           recommendations, disease diagnosis, etc.) Make sure you have at least 4 parallel lists 
-          of at least 5 elements in the knowledge base and at least 3 questions to ask the user. In the <c>expert</c> function, change the parameters of the function to the 3 answers and change the if statements
-          to check for matches with the parallel lists. Finally, change the output to recommend the best option based on the user's answers. 
+          of at least 5 elements in the knowledge base and at least 3 questions to ask the user. In the <c>expert</c> function, change the parameters of the function to the 3 or more answers and 
+          change the if statements to check for matches with the parallel lists. Finally, change the output 
+          to recommend the best option based on the user's answers. 
         </p>
       </statement>
       <program interactive="activecode" language="python">
@@ -1612,8 +1613,8 @@ living_spaces = ["all", "house", "all", "all" ]
 
 
 # EXPERT SYSTEM
-# This procedure compares user preferences with
-# the characteristics of each pet.
+# This function compares users answers with the characteristics of each pet
+# and returns a list of pet recommendations
 def expert(activity, space):
     recommendations = []
 
