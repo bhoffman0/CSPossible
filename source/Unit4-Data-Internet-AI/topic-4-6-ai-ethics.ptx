@@ -488,7 +488,7 @@
     </note>
 
      <idx><h>AI use</h><h>chatbot work task</h></idx>
-     
+
       <activity label="ai-job-displacement">
         <title>AI Job Displacement Discussion</title>
         <statement>
@@ -516,8 +516,9 @@
       difficult to distinguish from reality. European Union laws that went into effect in 2026 require
       clear labeling and machine-readable marking for synthetic media and deepfakes. These changes 
       are still in progress and difficult to enforce. The rise of social media has made it easier for 
-      for misinformation and synthetic content to spread. Training with copyrighted data and bias in data will be 
-      discussed in the next lesson.</p>
+      for misinformation and synthetic content to spread. Hackers and spammers have also been using
+      AI for cyberattacks, but AI has also been used to identify and prevent such attacks. AI training
+      has also been criticized for using copyrighted data without permission and for bias in the training data, which will be discussed in the next lesson.</p>
 
     <note>
       <title>4.6.B.7</title>
@@ -601,12 +602,14 @@
   </choices>
 </activity>
 
-    <p>The environmental impact of AI is also a growing concern. As AI systems become more prevalent, their 
-      energy consumption and the resources required for their operation are increasing. Many communities
-    are fighting back against data centers being built in their areas. Chinese AI companies have shown that it 
-    is possible to develop AI systems that require less training and less resources. As the technology 
-    improves, the environmental impact may decrease if companies adopt more sustainable practices, due to
-    societal or government pressure. 
+    <p>The environmental impact of AI is an important concern. As AI systems become more prevalent, their   
+    energy consumption and the resources required for their operation are increasing. Many communities
+    are fighting back against data centers being built in their areas.  AI models are rapidly improving their
+    energy efficiency. For example, OpenAI has published their 2026 ChatGPT model's <url href="https://openai.
+    com/index/how-much-water-and-electricity-does-ai-use/">electricity and water use</url> and claim that
+    a median prompt only requires 0.33 watt-hours of electricity, about as much as a TV uses in 15 seconds.
+    Training models requires significant computational resources and can be energy-intensive. As 
+    the technology improves, the environmental impact may decrease if companies adopt more sustainable practices, due to societal or government pressure. 
   </p>
     <note>
       <title>4.6.B.8</title>
@@ -711,6 +714,14 @@
   <subsection xml:id="ethical-matrix">
     <title>Analyzing AI Impacts: Ethical Matrix</title>
    
+    <p>Analyzing an AI system's impacts involves considering many factors like the following:</p>
+    <ul>
+      <li>Who uses the system and who is affected by it?</li>
+      <li>Where is it deployed and at what scale?</li>
+      <li>How do outputs influence decisions and behavior?</li>
+      <li>Who benefits, who may be harmed or left out, and what changes when context or scale changes?</li>
+    </ul>
+
     <note>
       <title>4.6.B.9</title>
       <p>
@@ -720,6 +731,53 @@
         out, and what changes when context or scale changes.
       </p>
     </note>
+
+    <p>An <term>ethical matrix</term> is a decision-making tool that helps evaluate the impacts of decisions 
+      on different stakeholders (users) based on ethical concerns or criteria. The ethical matrix was designed for 
+      <url href="https://en.wikiversity.org/wiki/Ethical_matrix">bioethics</url> and was later adapted for use
+      for <url href="https://sloanreview.mit.edu/article/auditing-algorithmic-risk/">computer and AI 
+        algorithms</url> by Cathy O'Neil who wrote the book "Weapons of Math Destruction" about the social 
+        impacts of algorithms that make decisions about people's lives. 
+        The ethical matrix is a table with different groups/stakeholders in rows and ethical concerns in 
+        columns to show who benefits or is harmed by the technology. Here is an example of an ethical
+        matrix for fraud detection software that credit card companies use.  The red cells indicate who is 
+        harmed. The customers who experience false positives are harmed if their credit card is blocked by the 
+        system wrongly. And the company is harmed if it cannot catch actual fraud. If there are too many
+        false positives and false negatives, the software is not effective and has ethical concerns. 
+      </p>
+
+      <image source="_static/Unit4images/ethical-matrix-fraud-detector.webp" alt="Ethical Matrix" width="90%" />
+
+      <activity label="ethical-matrix-activity">
+        <title>Ethical Matrix Activity</title>
+        <statement>
+          <p>
+            Teachers and schools are worried that AI tools make it easy to cheat and bypass learning. They want
+            to purchase software that can help them detect AI use in students' work, but these tools are not very effective.
+            They have false positives where innocent students are flagged as cheating and false negatives 
+            where actual cheating goes undetected. 
+          </p>
+          <ul>
+            <li>Create an ethical matrix with at least 3 rows for the 
+            different stakeholders/groups (using the matrix above or the <url href="https://sloanreview.mit.edu/article/auditing-algorithmic-risk/">article</url> as a guide) and columns for false positives 
+            and false negatives. 
+            In the cells, instead of colors, describe with a couple words whether and how that group is harmed 
+            or benefits from the false positives and false negatives. 
+            </li>
+            <li>
+            Create another matrix with the same stakeholders but with columns for the ethical concerns of 
+            fairness, transparency, and privacy. In the cells, describe whether and how the concerns affect 
+            each group.
+            </li>
+            <li>Given your ethical matrices, do you think schools should purchase AI detection software? Why 
+              or why not? What safeguards could be put in place to reduce the risks of false positives and 
+              false negatives?
+            </li>
+          </ul>
+        </statement>
+        <response/>
+      </activity>
+
 
     <note>
       <title>4.6.B.1</title>
@@ -774,12 +832,8 @@
       </p>
     </note>
 
- 
-
-    
-
-   
   </subsection>
+
 
   <subsection xml:id="LOs-4-6">
     <title>Learning Objectives Review</title>
