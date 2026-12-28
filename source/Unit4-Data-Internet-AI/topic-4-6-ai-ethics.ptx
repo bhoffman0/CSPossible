@@ -713,7 +713,10 @@
   
   <subsection xml:id="ethical-matrix">
     <title>Analyzing AI Impacts: Ethical Matrix</title>
-   
+
+    <idx><h>AI</h><h>ethical matrix</h></idx>
+    <idx>ethical matrix</idx>
+
     <p>Analyzing an AI system's impacts involves considering many factors like the following:</p>
     <ul>
       <li>Who uses the system and who is affected by it?</li>
@@ -778,7 +781,11 @@
         <response/>
       </activity>
 
-
+    <p>Using the ethical matrix, we can see that AI systems will affect different groups in different ways. 
+      Many AI systems are designed just to meet a specific goal, but they can have unintended consequences or 
+      uneven outcomes for other groups. 
+      The matrix helps us visualize the potential consequences of AI implementation and guide decision-making.
+    </p>
     <note>
       <title>4.6.B.1</title>
       <p>
@@ -789,15 +796,6 @@
       </p>
     </note>
 
-    <note>
-      <title>4.6.B.2</title>
-      <p>
-        AI impacts can change when a tool is deployed in a new context or used beyond its
-        original purpose. In these cases, mismatches between training data, design assumptions,
-        and real-world use can lead to different outcomes.
-      </p>
-    </note>
-
        <note>
       <title>4.6.B.5</title>
       <p>
@@ -805,6 +803,15 @@
         and labels that shape which users the system works well for, design choices that determine
         what errors are tolerated and what feedback users receive, and decision-making practices
         that determine how outputs are applied in real life.
+      </p>
+    </note>
+
+    <note>
+      <title>4.6.B.2</title>
+      <p>
+        AI impacts can change when a tool is deployed in a new context or used beyond its
+        original purpose. In these cases, mismatches between training data, design assumptions,
+        and real-world use can lead to different outcomes.
       </p>
     </note>
 
@@ -834,8 +841,40 @@
 
   </subsection>
 
+ <subsection xml:id="ai-ethics-project">
+ <title>AI Ethical Design Project</title>
 
-  <subsection xml:id="LOs-4-6">
+    <idx><h>unplugged</h><h>ethical design</h></idx>
+    <idx><h>projects</h><h>ethical design</h></idx>
+    <idx><h>POGIL group activity</h><h>ethical design</h></idx>
+
+ <p>Design an AI application that addresses a real-world problem and helps society.  You can work in groups or 
+  individually as informed by your instructor. This project only involves coming up with your idea and 
+  analyzing it with ethical design criteria. It does not require coding or implementation. </p>
+
+   <project label="ai-ethics-project">
+      <title>AI Ethical Design Project</title>
+      <statement>
+        <p>In groups or individually, design an AI application that addresses a real-world problem and helps society. Answer the following questions: </p>
+          <ol>
+            <li>What problem are you trying to solve? How will AI be used to address this problem?</li>
+            <li>Who will use the application? And who else, if anoyone, might be affected by the application?
+            </li>
+            <li>Which of the following ethical criteria are important for your application? 
+              Fairness, transparency, privacy, safety, and accountability. Explain why each is important or not. Or if there are other ethical criteria that are important.
+            </li>
+          <li>Complete an ethical matrix with rows for each stakeholder (users or those affected by the app) 
+            and columns for each ethical criteria (using the matrix above or the <url href="https://sloanreview.mit.edu/article/auditing-algorithmic-risk/">article</url> as a guide). If relevant, include columns for false positives and 
+            false negatives or other positive and negative effects. 
+            What are some concerns outlined by the ethical matrix? </li>
+          <li>Describe at least three design decisions that address ethical concerns, for example to ensure privacy or transparency. What is the most important ethical trade-off you faced, and why did you make the choice you did?</li>
+   </ol>
+   </statement>
+   <response/>
+   </project>
+ </subsection>
+  
+ <subsection xml:id="LOs-4-6">
     <title>Learning Objectives Review</title>
 
     <remark>
