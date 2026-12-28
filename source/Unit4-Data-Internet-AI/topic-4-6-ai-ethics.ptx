@@ -35,7 +35,8 @@
 
     <p>
       How can we evaluate AI systems to ensure they are ethical and safe for society? 
-      Laws have not yet caught up with the rapid development of AI, but ethical guidelines have been developed by organizations such as 
+      Laws have not yet caught up with the rapid development of AI, but organizations have developed
+      ethical guidelines such as  
       the <url href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics">UN 10 core principles for AI ethics</url> and the <url href="https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai">European Union AI Act guidelines for trustworthy AI</url>. 
       The <url href="https://artificialintelligenceact.eu/high-level-summary/">European Union AI Act</url>
       is the world's first law regulating AI, with AI companies required to reach full 
@@ -175,8 +176,12 @@
 <response/>
 </activity>
 
-<p>Evidence such as documentation and testing make sure an AI system is meeting ethical design criteria. 
-  For example, the EU AI Act provides an <url href="https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/">online compliance checker</url>. Most AI tools have usage and privacy policies. For example, Gemini AI has a <url href="https://gemini.google/policy-guidelines/">list of restricted activities</url> and a <url href="https://support.google.com/gemini/answer/13594961?hl=en">privacy policy</url>. Educational accounts usually have stricter privacy policies than personal accounts, where any shared data can be used to train AI models or to generate customized advertisements. 
+<p>Evidence such as documentation and testing helps determine whether an AI system meets ethical design criteria.
+  For example, the EU AI Act provides an <url href="https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/">online compliance checker</url>. 
+  Most AI tools have usage and privacy policies. For example, Gemini AI has a <url href="https://gemini.google/policy-guidelines/">list of restricted activities</url> 
+  and a <url href="https://support.google.com/gemini/answer/13594961?hl=en">privacy policy</url>. 
+  Educational accounts usually have stricter privacy policies than personal accounts, where shared data may 
+  be used to train AI models or generate customized advertisements.
 </p>
     <note>
       <title>4.6.A.2</title>
@@ -329,7 +334,7 @@
     <choice correct="yes">
       <statement>
         <p>
-        Allow users choose how much personal information they
+        Allow users to choose how much personal information they
         share and adjust their personalization settings.
       </p>
       </statement>
@@ -358,8 +363,8 @@
   </choices>
 </activity>
 
-<p>Developers of software should use ethical design criteria to reduce harm and revise their products
-  before, during, and after release of their software.</p>
+<p>Software developers should use ethical design criteria to reduce harm and revise their products
+   before and after release.</p>
     <note>
       <title>4.6.A.7</title>
       <p>
@@ -449,9 +454,9 @@
 
      <p>
       AI has the potential to increase productivity and to help solve world problems such as 
-      hunger, illness, global warming, etc.  
-      However, there are also many negative impacts of AI and robotic automation on society, such 
-      as job displacement, wealth inequality, social disruption, environmental impacts, cybersecurity risks, etc.
+      hunger, diseases, global warming, etc.
+      However, AI and robotic automation can also have many negative impacts on society,
+      such as job displacement, wealth inequality, social disruption, environmental impacts, cybersecurity risks, etc.
       These are serious issues that society and our governments will need to address as AI becomes more widespread.
      </p> 
 
@@ -504,7 +509,7 @@
               workplace setting? How do you think generative AI will help or hinder humans?
           </li>
             <li>As AI and robotic automation increases, do you think companies or governments should have an 
-              ethical responsibility to support or re-train people whose jobs disappear? Discuss who has the 
+              ethical responsibility to support or retrain people whose jobs disappear? Discuss who has the
               ethical responsibility if any, and propose one concrete policy for companies or governments (e.g., 
               retraining, limits on companies using automation, Universal Basic Income, etc) and discuss 
               its limitations.
@@ -516,12 +521,11 @@
 
     <p>Another concern is how AI can be used by humans for harmful purposes, such as spreading 
       misinformation, manipulating public opinion, or conducting cyberattacks. 
-      <term>Deepfakes</term> and <term>synthetic media</term> where videos or images are created or 
-      manipulated have become so good that they are difficult to distinguish from reality. 
+      <term>Deepfakes</term> and <term>synthetic media</term> (videos or images that are created or
+      manipulated) have become so realistic that they are difficult to distinguish from real media. 
       European Union laws that went into effect in 2026 require
       clear labeling and machine-readable marking for synthetic media and deepfakes. These changes 
-      are still in progress and difficult to enforce. The rise of social media has made it easier for 
-      for misinformation and synthetic content to spread. 
+      are still in progress and difficult to enforce. The rise of social media has made it easier for misinformation and synthetic content to spread.
     </p>
 
     <note>
@@ -608,7 +612,7 @@
       Hackers and spammers have also been using AI for cyberattacks, but AI has also been used to identify 
       and prevent such attacks. 
       There have also been cases of autonomous AI agents breaking into websites and acting in ways that are 
-      not aligned with societal values. <term>Alignment</term> of AI systems with human values is an active 
+      not aligned with societal values. <term>Alignment</term> of AI systems with human values is an active
       area of research and development. AI companies have also been criticized for using copyrighted data 
       without permission and for bias in the training data, which will be discussed in the next lesson.
     </p>
@@ -616,11 +620,12 @@
     <p>The environmental impact of AI is also an important concern. As AI systems become more prevalent, their   
     energy consumption and the resources required for their operation are increasing. Many communities
     are fighting back against data centers being built in their areas.  AI models are rapidly improving their
-    energy efficiency. For example, OpenAI has published their 2026 ChatGPT model's <url href="https://openai.
-    com/index/how-much-water-and-electricity-does-ai-use/">electricity and water use</url> and claim that
-    a median prompt only requires 0.33 watt-hours of electricity, about as much as a TV uses in 15 seconds.
-    Training models requires significant computational resources and can be energy-intensive. As 
-    the technology improves, the environmental impact may decrease if companies adopt more sustainable practices, due to societal or government pressure. 
+    energy efficiency. For example, OpenAI has published data about ChatGPT's <url href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/">electricity and water use in 2026</url> 
+    reporting that answering a prompt usually only requires 0.33 watt-hours of electricity, about as much as 
+    a TV uses in 15 seconds. This does not include training the model, which requires significant 
+    computational and energy resources, but there have been great improvements there too. As 
+    the technology improves, the environmental impacts may decrease, especially if societal or government 
+    pressures push companies to adopt more sustainable practices.
   </p>
     <note>
       <title>4.6.B.8</title>
@@ -748,16 +753,16 @@
 
     <p>An <term>ethical matrix</term> is a decision-making tool that helps evaluate the impacts of decisions 
       on different stakeholders (users) based on ethical concerns or criteria. The ethical matrix was designed for 
-      <url href="https://en.wikiversity.org/wiki/Ethical_matrix">bioethics</url> and was later adapted for use
-      for <url href="https://sloanreview.mit.edu/article/auditing-algorithmic-risk/">computer and AI 
-        algorithms</url> by Cathy O'Neil who wrote the book "Weapons of Math Destruction" about the social 
+      <url href="https://en.wikiversity.org/wiki/Ethical_matrix">bioethics</url> and was later adapted for
+      <url href="https://sloanreview.mit.edu/article/auditing-algorithmic-risk/">computer and AI
+      algorithms</url> by Cathy O'Neil, who wrote the book "Weapons of Math Destruction" about the social
         impacts of algorithms that make decisions about people's lives. 
         The ethical matrix is a table with different groups/stakeholders in rows and ethical concerns in 
         columns to show who benefits or is harmed by the technology. Here is an example of an ethical
-        matrix for fraud detection software that credit card companies use.  The red cells indicate who is 
-        harmed. The customers who experience false positives are harmed if their credit card is blocked by the 
-        system wrongly. And the company is harmed if it cannot catch actual fraud. If there are too many
-        false positives and false negatives, the software is not effective and has ethical concerns. 
+        matrix for fraud-detection software that credit card companies use. The red cells indicate which stakeholders
+        could be harmed. Customers who experience false positives are harmed if the system wrongly blocks their credit cards.
+        The company is harmed if the system misses actual fraud. Too many false positives or false negatives can make
+        the software ineffective and raise ethical concerns.
       </p>
 
       <image source="_static/Unit4images/ethical-matrix-fraud-detector.webp" alt="Ethical Matrix" width="90%" />
@@ -1180,15 +1185,16 @@
         <p>In groups or individually, design an AI application that addresses a real-world problem and helps society. Answer the following questions: </p>
           <ol>
             <li>What problem are you trying to solve? How will AI be used to address this problem?</li>
-            <li>Who will use the application? And who else, if anoyone, might be affected by the application?
+            <li>Who will use the application? Who else, if anyone, might be affected by it?
             </li>
-            <li>Which of the following ethical criteria are important for your application? 
-              Fairness, transparency, privacy, safety, and accountability. Explain why each is important or not. Or if there are other ethical criteria that are important.
+            <li>Which ethical criteria are important for your application?
+              Consider fairness, transparency, privacy, safety, and accountability. Explain which criteria matter
+              and why, and identify any other ethical criteria that apply.
             </li>
-          <li>Complete an ethical matrix with at least 3 rows for each stakeholder (users or those affected by the app) 
-            and at least 3 columns for each ethical criteria (using the matrix above or the <url href="https://sloanreview.mit.edu/article/auditing-algorithmic-risk/">article</url> as a guide). If relevant, include columns for false positives and 
-            false negatives or other positive and negative effects. In each cell, describe whether and how 
-            that group is harmed or affected or benefits  from the ethical criteria.
+          <li>Complete an ethical matrix with at least 3 rows for stakeholders (users or others affected by the app)
+            and at least 3 columns for ethical criteria (using the matrix above or the <url href="https://sloanreview.mit.edu/article/auditing-algorithmic-risk/">article</url> as a guide). If relevant, include columns for false positives and
+            false negatives or other positive and negative effects. In each cell, describe whether and how
+            the ethical criterion harms, affects, or benefits that group.
             What are some conclusions from the ethical matrix? </li>
           <li>Describe at least three design decisions that address ethical concerns, for example to ensure privacy or transparency. What is the most important ethical trade-off you faced, and why did you make the choice you did?</li>
    </ol>
