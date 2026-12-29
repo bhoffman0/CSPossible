@@ -41,10 +41,10 @@
       The <url href="https://artificialintelligenceact.eu/high-level-summary/">European Union AI Act</url>
       is the world's first comprehensive AI regulation, with requirements that take effect in stages by 2028 
       for AI products used in Europe.  
-      The EU AI Act bans certain AI systems that are considered high risk, such as those that manipulate human 
-      behavior or exploit vulnerabilities of specific groups or nonconsensual situations. It also requires 
-      transparency and accountability 
-      for AI systems that are used in high-risk areas such as healthcare, law enforcement, and employment.
+      The EU AI Act regulates high risk AI systems and prohibits systems that manipulate human 
+      behavior or exploit vulnerabilities of specific groups or nonconsensual situations. 
+      High-risk systems used in areas such as healthcare, law enforcement, and
+      employment are required to include transparency and human oversight.
       Here are five <term>ethical design criteria</term> based on the UN and EU guidelines that can be used to 
       evaluate AI systems:
     </p>
