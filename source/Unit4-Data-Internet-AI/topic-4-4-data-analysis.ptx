@@ -1308,13 +1308,14 @@ myTests().main()
   </subsection>
  
   <subsection xml:id="data-project">
-    <title>Data Project Coding Challenge</title>
+    <title>Coding Challenge: Data Project</title>
 
     <idx><h>projects</h><h>data project</h></idx>
     <idx><h>coding challenge</h><h>data project</h></idx>
 
     <p>In this project, you will analyze a dataset of your choice using Python.  
       You can work in pairs or individually, as determined by your instructor.
+      An extension of this project would be a great AP CSP Create Project.
       You can use the countries dataset we have been using in this lesson but 
       analyze different columns, or use a different dataset from the ones below, which 
       are loaded into the active code area below. Use the filenames below to read them into a list 

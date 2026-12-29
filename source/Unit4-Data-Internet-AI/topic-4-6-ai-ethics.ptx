@@ -1,33 +1,188 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="topic-4-6-ai-ethics">
-  <time minutes="90" />
+  <time minutes="45" />
   <title>Ethics and Effects of AI</title>
 
-  <idx>ai-ethics-effects</idx>
+  <idx><h>AI</h><h>ethics</h></idx>
+  <idx><h>AI</h><h>effects</h></idx>
+   <idx><h>AI</h><h>impacts</h></idx>
+
   <introduction>
     <p>Quick Links:
-      <xref text="global" ref="ethical-design-evaluation, ai-society-economy-culture,
+      <xref text="global" ref="ethical-design, ai-impacts, ethical-matrix, ethics-project,
       LOs-4-6, vocab-4-6"/>
     </p>
-    <p>
-      In this topic, we evaluate AI systems with ethical design criteria and explain
-      how AI impacts society, the economy, and culture.
+    
+    <p>      
+      As AI use becomes more widespread, ethical oversight becomes increasingly important. In this topic, we 
+      evaluate AI systems with ethical design criteria and explain
+      how AI impacts society, the economy, and culture. Watch the <url href="https://www.youtube.com/watch?v=zNxw5gJtHLc">video</url> 
+      below about the impacts of AI and the importance of ethics. 
     </p>
+        <video youtube="zNxw5gJtHLc" label="codeAI" /> 
+
   </introduction>
 
-  <subsection xml:id="ethical-design-evaluation">
+  <subsection xml:id="ethical-design">
     <title>Evaluating AI with Ethical Design Criteria</title>
+
+      <idx><h>AI</h><h>ethical design criteria</h></idx>
+      <idx>ethical design criteria</idx>
+      <idx><h>AI</h><h>accountability</h></idx>
+      <idx><h>AI</h><h>transparency</h></idx>
+      <idx><h>AI</h><h>privacy</h></idx>
+
+    <p>
+      How can we evaluate AI systems to ensure they are ethical and safe for society? 
+      Laws have not yet caught up with the rapid development of AI, but organizations have developed
+      ethical guidelines such as  
+      the <url href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics">UN 10 core principles for AI ethics</url> and the <url href="https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai">European Commission's Ethics Guidelines for Trustworthy AI</url>.
+      The <url href="https://artificialintelligenceact.eu/high-level-summary/">European Union AI Act</url>
+      is the world's first comprehensive AI regulation, with requirements that take effect in stages by 2028 
+      for AI products used in Europe.  
+      The EU AI Act regulates high risk AI systems and prohibits systems that manipulate human 
+      behavior or exploit vulnerabilities of specific groups or nonconsensual situations. 
+      High-risk systems used in areas such as healthcare, law enforcement, and
+      employment are required to include transparency and human oversight.
+      Here are five <term>ethical design criteria</term> based on the UN and EU guidelines that can be used to 
+      evaluate AI systems:
+    </p>
+    <ul><li><term>Fairness</term>: Does the AI system treat all 
+      users equitably without bias against any group?
+    </li>
+      <li><term>Transparency</term>: Is the AI system's decision-making process clear and understandable to users?
+      </li>
+      <li><term>Privacy</term>: Does the AI system protect the personal data of users?
+      </li>
+      <li><term>Safety</term>: Does the AI system protect users, society, and the environment from harm? 
+      </li>
+      <li><term>Accountability</term>: Who is responsible for the actions and potential harm from the AI system? </li>
+    </ul>
+  
+    <image source="_static/Unit4images/responsible-AI-EC-council.jpg" alt="Responsible AI EC Council" width="90%" />  
 
     <note>
       <title>4.6.A.1</title>
       <p>
-        Ethical design uses criteria to evaluate AI systems, including fairness,
+        <term>Ethical design</term> uses criteria to evaluate AI systems, including fairness,
         transparency, privacy, safety, and accountability. Developers use these criteria
         to guide choices about data, model behavior, user experience, and safeguards.
       </p>
     </note>
 
+     <note>
+      <title>4.6.A.6</title>
+      <p>
+        To evaluate an AI system, people apply ethical design criteria by asking questions such as:
+        Is the system fair across different users and contexts? Is it transparent about when it is
+        used and what it is doing? Does it minimize data collection and protect privacy? Who is
+        responsible when it fails? What protections reduce harm?
+      </p>
+    </note>
+    
+<activity label="matching-ai-ethical-design-criteria">
+  <title>Ethical Design Criteria</title>
+  <statement>
+    <p>
+      Match each example of an AI system with the ethical design
+      criterion that it may be violating.
+    </p>
+  </statement>
+  <feedback>
+    <p>
+      Responsible AI design involves considering several ethical
+      criteria. Fairness means treating people equitably.
+      Transparency means making it clear when and how AI is being
+      used. Privacy means protecting personal information.
+      Safety means preventing harm to people. Accountability
+      means ensuring that someone is responsible for the actions
+      and decisions of an AI system.
+    </p>
+    <p>
+      An AI system may raise concerns about more than one ethical
+      criterion, but each example highlights one primary concern.
+    </p>
+  </feedback>
+  <cardsort>
+    <match>
+      <premise>
+        A company randomly assigns customers to either an AI or human agent to answer their questions without informing the customers.
+      </premise>
+      <response>Transparency Concern</response>
+    </match>
+
+    <match>
+      <premise>
+        A company uses customers' location information, browsing history, and personal details to train its AI
+        system.
+      </premise>
+      <response>Privacy Concern</response>
+    </match>
+
+    <match>
+      <premise>
+        A police department uses an AI system to predict which people are likely to commit crimes, based on
+        historical arrest data. </premise>
+      <response>Fairness Concern</response>
+    </match>
+
+    <match>
+      <premise>
+        An AI medical assistant recommends potentially harmful treatment. 
+      </premise>
+      <response>Safety Concern</response>
+    </match>
+
+    <match>
+      <premise>
+        A self-driving car causes a minor car accident, but it's not clear who is responsible for the damages.
+      </premise>
+      <response>Accountability Concern</response>
+    </match>
+  </cardsort>
+</activity>
+
+<activity label="ai-ethics-discussion">
+<title>Case Study: AI Tracking of Students</title>
+  <statement>
+    <p>
+    What if your school was considering an AI system to track student performance and predict which 
+    students are at risk of failing? The system would:
+    </p>
+    <ul>
+      <li>Analyze student attendance, grades, and assignment submissions.</li>
+      <li>Predict which students are at risk of failing.</li>
+      <li>Alert teachers and counselors when a student needs help.</li>
+      <li>Recommend interventions.</li>
+    </ul>
+    <p>Discuss and answer the following questions:</p>
+    <ol>
+      <li>What are the potential benefits of using this AI system?</li>
+      <li>What are the potential risks of using this AI system?</li>
+      <li>Consider the ethical criteria of privacy and fairness. Are there privacy concerns 
+        about how student data is collected, stored, and used? 
+        Are there concerns about how this system or the school might treat students differently based on 
+        their background or personal information? Could there be false positives? 
+      </li>
+      <li>Consider the ethical criteria of transparency, safety, and accountability.
+         Should students and parents know that the system is making predictions about them?
+         Who gets to see those predictions?
+         Who is responsible if the system causes harm?
+      </li>
+      <li>What safeguards could be put in place to reduce some of these risks?</li>
+    </ol>
+</statement>
+<response/>
+</activity>
+
+<p>Evidence such as documentation and testing helps determine whether an AI system meets ethical design criteria.
+  For example, the EU AI Act provides an <url href="https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/">online compliance checker</url>. 
+  Most AI tools have usage and privacy policies. For example, Gemini AI has a <url href="https://gemini.google/policy-guidelines/">list of restricted activities</url> 
+  and a <url href="https://support.google.com/gemini/answer/13594961?hl=en">privacy policy</url>. 
+  Educational accounts usually have stricter privacy policies than personal accounts, where shared data may 
+  be used to train AI models or generate customized advertisements.
+</p>
     <note>
       <title>4.6.A.2</title>
       <p>
@@ -35,24 +190,6 @@
         criteria. Methods include testing performance across different groups and contexts,
         reviewing how data is collected and used, observing users to identify confusion or
         barriers, and examining how the system's outputs are used in decision making.
-      </p>
-    </note>
-
-    <note>
-      <title>4.6.A.3</title>
-      <p>
-        Ethical design often involves trade-offs, such as how personalization can conflict
-        with privacy. Developers should document decisions, explain constraints, and choose
-        designs that reduce risk and protect users.
-      </p>
-    </note>
-
-    <note>
-      <title>4.6.A.4</title>
-      <p>
-        Developers assess impacts before deployment and revise designs based on user feedback,
-        then continue monitoring after release because real-world use can reveal new issues or
-        model drift.
       </p>
     </note>
 
@@ -65,16 +202,169 @@
       </p>
     </note>
 
+<activity label="matching-ai-ethical-evidence">
+  <title>Evidence for Ethical Design Criteria</title>
+  <statement>
+    <p>
+      Developers collect evidence to determine whether an AI
+      system meets ethical design criteria. Match each type of
+      evidence with the ethical criterion it helps evaluate.
+    </p>
+  </statement>
+  <feedback>
+    <p>
+      Developers need evidence to evaluate whether an AI system
+      is designed and used responsibly. They can compare system
+      performance across different groups to evaluate fairness,
+      examine data collection practices to evaluate privacy,
+      observe users to evaluate transparency, test for harmful
+      outcomes to evaluate safety, and examine how decisions
+      are made and who is responsible to evaluate accountability.
+    </p>
+
+  </feedback>
+  <cardsort>
+    <match>
+      <premise>
+       Performance tests of an AI system across different groups of users and contexts.
+      </premise>
+      <response>Fairness Evidence</response>
+    </match>
+
+    <match>
+      <premise>
+        Documentation of the AI system's data collection practices and uses of personal information.
+      </premise>
+      <response>Privacy Evidence</response>
+    </match>
+
+    <match>
+      <premise>
+        Documentation of how the AI system works, what data it uses, and how it makes decisions.
+      </premise>
+      <response>Transparency Evidence</response>
+    </match>
+
+    <match>
+      <premise>
+       Performance tests of whether the AI system's outputs could cause harm to users or society.
+      </premise>
+      <response>Safety Evidence</response>
+    </match>
+
+    <match>
+      <premise>
+        Documentation of the decision-making process and who is responsible for actions of an AI system.
+      </premise>
+      <response>Accountability Evidence</response>
+    </match>
+  </cardsort>
+</activity>
+
+<activity label="ai-privacy">
+  <title>AI Privacy and Data Collection</title>
+  <statement>
+    <p>
+      As AI chat tools improve, users are forming connections and sharing more personal information 
+      with them. This raises important questions about privacy and data protection. 
+      Explore the <url href="https://support.google.com/gemini/answer/13594961">Gemini Apps Privacy Hub</url> (and if you have a Gemini account <url href="https://myactivity.google.com/product/gemini">https://myactivity.google.com/product/gemini</url>) to answer the following questions:
+    </p>
+<ol>
+  <li>Does Gemini collect and store the prompts that you type into the chat?</li>
+  <li>How long does Gemini keep your data?</li>
+  <li>Will your data be used to train other AI models?</li>
+  <li>Do humans at Google or your organization have access to your data?</li>
+  <li>What concerns do you have about this privacy policy?</li>
+</ol> 
+</statement>
+<response/>
+</activity>
+
+<p>When designing software, developers often find trade-offs between protecting data privacy and providing 
+  useful features. For example, a chatbot might be more useful if it can remember previous conversations 
+  and information about the user, but 
+  this could raise privacy concerns if the data is not properly protected.</p>
     <note>
-      <title>4.6.A.6</title>
+      <title>4.6.A.3</title>
       <p>
-        To evaluate an AI system, people apply ethical design criteria by asking questions such as:
-        Is the system fair across different users and contexts? Is it transparent about when it is
-        used and what it is doing? Does it minimize data collection and protect privacy? Who is
-        responsible when it fails? What protections reduce harm?
+        Ethical design often involves trade-offs, such as how personalization can conflict
+        with privacy. Developers should document decisions, explain constraints, and choose
+        designs that reduce risk and protect users.
       </p>
     </note>
 
+<activity label="ai-privacy-mcq">
+  <statement>
+    <p>
+      A music streaming service uses AI to recommend songs
+      based on users' listening histories. Which design decision should the developers choose?
+    </p>
+  </statement>
+    <choices randomize="yes">
+    <choice>
+      <statement>
+      <p>
+        Collect detailed information about users to maximize
+        the personalization of recommendations.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          This approach prioritizes personalization but may
+          collect more personal information than users want
+          to share.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+        Collect only basic information needed to provide
+        recommendations.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          This approach limits data collection and protects
+          privacy, but it does not give users a choice about
+          the level of personalization.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="yes">
+      <statement>
+        <p>
+        Allow users to choose how much personal information they
+        share and adjust their personalization settings.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          This approach gives users meaningful control over
+          the balance between personalization and privacy.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+        Collect listening history to personalize recommendations,
+        but allow users to delete their listening history at any time. 
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          This approach gives users some control, but it does not
+          provide a clear choice about how much data is collected
+          or how it is used.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
+
+<p>Software developers should use ethical design criteria to reduce harm and revise their products
+   before and after release.</p>
     <note>
       <title>4.6.A.7</title>
       <p>
@@ -83,10 +373,422 @@
         groups, or giving users meaningful control like the ability to opt out or adjust settings.
       </p>
     </note>
+
+    <note>
+      <title>4.6.A.4</title>
+      <p>
+        Developers assess impacts before deployment and revise designs based on user feedback,
+        then continue monitoring after release because real-world use can reveal new issues or
+        model drift.
+      </p>
+    </note>
+
+<activity label="matching-ai-risk-reductions">
+  <title>Reducing AI Risks</title>
+  <statement>
+    <p>
+      Match each design change with the ethical concern it
+      could help reduce.
+    </p>
+  </statement>
+  <feedback>
+    <p>
+      Developers can reduce ethical risks through changes
+      such as improving disclosure, collecting less personal
+      information, adding human review, testing across different
+      groups, and giving users more control over how a system
+      is used.
+    </p>
+  </feedback>
+  <cardsort>
+    <match>
+      <premise>
+        Improve disclosure by clearly informing users when
+        they are interacting with AI.
+      </premise>
+      <response>
+        Users do not realize that they are interacting with
+        an AI chatbot rather than a human.
+      </response>
+    </match>
+    <match>
+      <premise>
+        Add user controls for the amount of personal information collected
+        and stored.
+      </premise>
+      <response>
+        An AI application collects personal information that
+        is not necessary for its intended purpose.
+      </response>
+    </match>
+    <match>
+      <premise>
+        Add human review for high-risk decisions.
+      </premise>
+      <response>
+        An AI system makes recommendations that could have
+        serious consequences for people's lives.
+      </response>
+    </match>
+    <match>
+      <premise>
+        Expand testing across different groups and contexts.
+      </premise>
+      <response>
+        An AI system performs well in testing with one group
+        but has not been adequately tested with other groups.
+      </response>
+    </match>
+  </cardsort>
+</activity>
+
   </subsection>
 
-  <subsection xml:id="ai-society-economy-culture">
-    <title>How AI Impacts Society, Economy, and Culture</title>
+  <subsection xml:id="ai-impacts">
+    <title>Negative Impacts of AI</title>
+
+    <idx><h>AI</h><h>negative impacts</h></idx>
+    <idx><h>AI</h><h>job displacement</h></idx>
+    <idx><h>AI</h><h>social impacts</h></idx>
+    <idx><h>AI</h><h>environmental impacts</h></idx>
+
+     <p>
+      AI has the potential to increase productivity and to help solve world problems such as 
+      hunger, diseases, global warming, etc.
+      However, AI and robotic automation can also have many negative impacts on society,
+      such as job displacement, wealth inequality, social disruption, environmental impacts, cybersecurity risks, etc.
+      These are serious issues that society and our governments will need to address as AI becomes more widespread.
+     </p> 
+
+      <p>
+      We have experienced large shifts in employment due to technological advances in the past that we can learn from. We may be at the start of the world's 5th industrial revolution. 
+      </p>
+      <image source="_static/Unit4images/industrial-revolutions.png" alt="Industrial Revolutions" width="90%" />
+      <p>
+      The invention of the steam engine and the first industrial revolution replaced many manual labor jobs, but it also created new jobs in factories, transportation, etc. 
+      In the 1900s, around 40% of the U.S. workforce were farmers, but currently less 
+      than 1% are farmers, but we still grow enough to feed our population by using tractors, mechanical 
+      planters, harvesters, etc. instead of human labor. 
+      Now, many factory jobs are being automated and replaced by machines and robots at a rapid pace. Society 
+      welcomes some of these changes that improve the economy and replace dangerous, repetitive, low-paid jobs 
+      by automation as long as workers can be reskilled and find better jobs. 
+      </p>
+
+      <p>The rise of Generative AI has created a new wave of concern about job displacement, since 
+        many well-paid office jobs that require writing, coding, or design skills can now be done by AI.
+        Entry-level coding jobs have seen a significant decrease in demand since the rise of AI coding tools. 
+        However, there are also new jobs being created such as AI Engineer, Data Engineer, ML Engineer, AI 
+        Auditor, Robotics Engineer, etc. There is also an increasing demand for human oversight of AI systems 
+        and workers who know the capabilities and limitations of AI tools.
+        Watch the <url href="https://www.youtube.com/watch?v=RNGjQrCJXDQ">video</url> below about the impacts 
+        of AI on jobs and the economy. 
+            </p>
+
+      <video youtube="RNGjQrCJXDQ" label="video-AI-job-displacement"
+      />
+
+    <note>
+      <title>4.6.B.6</title>
+      <p>
+        AI can reshape work and economic systems by changing the cost, speed, and quality of tasks.
+        This can increase productivity and create new jobs and skills needs, while also contributing
+        to job displacement or changes in wages and working conditions.
+      </p>
+    </note>
+
+     <idx><h>AI use</h><h>chatbot work task</h></idx>
+
+      <activity label="ai-job-displacement">
+        <title>AI Job Displacement Discussion</title>
+        <statement>
+          <ol>
+            <li>Find a link online of a recent example of AI, robotics, or automation replacing or transforming a job. Post the link and describe it. What task was automated? What new human roles (if any) were created?  </li>
+            <li>Explore giving a Generative AI tool like Gemini or ChatGPT a task related to something done in 
+              the workforce (e.g. compose a work email, write some code, cybersecurity tasks, etc.). What did 
+              it do well? Did you notice any errors, biases, or limitations? Would you trust it in a real 
+              workplace setting? How do you think generative AI will help or hinder humans?
+          </li>
+            <li>As AI and robotic automation increases, do you think companies or governments should have an 
+              ethical responsibility to support or retrain people whose jobs disappear? Discuss who has the
+              ethical responsibility if any, and propose one concrete policy for companies or governments (e.g., 
+              retraining, limits on companies using automation, Universal Basic Income, etc) and discuss 
+              its limitations.
+              </li>
+       </ol>
+        </statement>
+        <response/>
+      </activity>
+
+    <p>Another concern is how AI can be used by humans for harmful purposes, such as spreading 
+      misinformation, manipulating public opinion, or conducting cyberattacks. 
+      <term>Deepfakes</term> and <term>synthetic media</term> (videos or images that are created or
+      manipulated) have become so realistic that they are difficult to distinguish from real media. 
+      European Union laws that went into effect in 2026 require
+      clear labeling and machine-readable marking for synthetic media and deepfakes. These changes 
+      are still in progress and difficult to enforce. The rise of social media has made it easier for misinformation and synthetic content to spread.
+    </p>
+
+    <note>
+      <title>4.6.B.7</title>
+      <p>
+        AI shapes culture and communication by filtering what people see and what content gets
+        created and shared. When these systems are widely used, they can influence what spreads,
+        what is rewarded with attention, and what people consider normal or trustworthy.
+      </p>
+    </note>
+
+  <activity label="ai-impacts-culture-communication">
+  <statement>
+    <p>
+      A social media platform uses an AI system to recommend
+      posts and videos to users. The system is designed to
+      maximize user engagement and time spent on the platform, so it frequently recommends
+      content that receives many likes, comments, and shares.
+      Which of the following is a possible broader impact of this system?
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice>
+      <statement>
+      <p>
+        The system ensures that users see a balanced range
+        of viewpoints because it recommends popular content.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Popularity does not necessarily indicate that content
+          represents a balanced range of viewpoints.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p>
+        The system may influence what people see and discuss
+        by giving greater visibility to content that generates
+        engagement, including misinformation or extreme viewpoints.
+      </p>
+      </statement> 
+      <feedback>
+        <p>
+          Recommendation systems can shape communication and
+          culture by influencing which content receives attention
+          and spreads widely.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement><p>
+        The system prevents misinformation because it prioritizes
+        content that is popular and widely shared.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Engagement does not guarantee that information is
+          accurate or trustworthy. Misleading content can also
+          attract attention.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement><p>
+        The system only affects individual users and cannot
+        influence broader communication patterns.
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          When widely used, recommendation systems can influence
+          what large groups of people see, share, and consider
+          important or trustworthy.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
+
+  <p>
+      Hackers and spammers have also been using AI for cyberattacks, but AI has also been used to identify 
+      and prevent such attacks. 
+      There have also been cases of autonomous AI agents breaking into websites and acting in ways that are 
+      not aligned with societal values. <term>Alignment</term> of AI systems with human values is an active
+      area of research and development. AI companies have also been criticized for using copyrighted data 
+      without permission and for bias in the training data, which will be discussed in the next lesson.
+    </p>
+
+    <p>The environmental impact of AI is also an important concern. As AI systems become more prevalent, their   
+    energy consumption and the resources required for their operation are increasing. Many communities
+    are fighting back against data centers being built in their areas.  AI models are rapidly improving their
+    energy efficiency. For example, OpenAI has published data about ChatGPT's <url href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/">electricity and water use in 2026</url> 
+    reporting that answering a prompt usually only requires 0.33 watt-hours of electricity, about as much as 
+    a TV uses in 15 seconds. This does not include training the model, which requires significant 
+    computational and energy resources, but there have been great improvements there too. As 
+    the technology improves, the environmental impacts may decrease, especially if societal or government 
+    pressures push companies to adopt more sustainable practices.
+  </p>
+    <note>
+      <title>4.6.B.8</title>
+      <p>
+        AI systems can have environmental impacts due to energy use, computing infrastructure,
+        and material consumption.
+      </p>
+    </note>
+
+    <activity label="ai-impacts-environment">
+  <statement>
+    <p>
+      A technology company builds a large data center to support
+      its AI services. 
+      Which of the following are potential direct environmental impacts
+      of the data center? Select all that apply.
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+      <p>
+        Increased energy consumption
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Data centers require substantial electricity. When
+          that electricity comes from fossil fuels, it can
+          contribute to greenhouse gas emissions.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="yes">
+      <statement>
+      <p>
+        Increased water consumption 
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Many data centers use water in cooling systems,
+          which can place additional demands on local water
+          resources.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="yes">
+      <statement>
+      <p>
+        Increased demand for computer hardware
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Data centers require physical servers and other
+          hardware, which can increase demand for materials
+          and contribute to electronic waste.
+        </p>
+      </feedback>
+    </choice>
+       <choice>
+      <statement>
+      <p>
+        Increased trash and human waste
+      </p>
+      </statement>
+      <feedback>
+        <p>
+          Data centers do not employ a lot of people, so they do not directly produce significant amounts of trash and human waste.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
+
+<activity label="ai-other-impacts">
+ <statement>
+  What other concerns do you have about AI? 
+  Find a recent news article link about this concern and summarize it. 
+  How do you think society should address this concern?
+ </statement>
+  <response/>
+  </activity>
+
+  </subsection>
+  
+  <subsection xml:id="ethical-matrix">
+    <title>Analyzing AI Impacts: Ethical Matrix</title>
+
+    <idx><h>AI</h><h>ethical matrix</h></idx>
+    <idx>ethical matrix</idx>
+
+    <p>Analyzing an AI system's impacts involves considering many factors like the following:</p>
+    <ul>
+      <li>Who uses the system and who is affected by it?</li>
+      <li>Where is it deployed and at what scale?</li>
+      <li>How do outputs influence decisions and behavior?</li>
+      <li>Who benefits, who may be harmed or left out, and what changes when context or scale changes?</li>
+    </ul>
+
+    <note>
+      <title>4.6.B.9</title>
+      <p>
+        To analyze AI's broader impact, consider how the system is used: identify who uses it and
+        who is affected, where it is deployed and at what scale, and how outputs influence decisions
+        and behavior. Use these observations to determine who benefits, who may be harmed or left
+        out, and what changes when context or scale changes.
+      </p>
+    </note>
+
+    <p>An <term>ethical matrix</term> is a decision-making tool that helps evaluate the impacts of decisions 
+      on different stakeholders (users) based on ethical concerns or criteria. The ethical matrix was designed for 
+      <url href="https://en.wikiversity.org/wiki/Ethical_matrix">bioethics</url> and was later adapted for
+      <url href="https://sloanreview.mit.edu/article/auditing-algorithmic-risk/">computer and AI
+      algorithms</url> by Cathy O'Neil, who wrote the book "Weapons of Math Destruction" about the social
+        impacts of algorithms that make decisions about people's lives. 
+        The ethical matrix is a table with different groups/stakeholders in rows and ethical concerns in 
+        columns to show who benefits or is harmed by the technology. Here is an example of an ethical
+        matrix for fraud-detection software that credit card companies use. The red cells indicate which stakeholders
+        could be harmed. Customers who experience false positives are harmed if the system wrongly blocks their credit cards.
+        The company is harmed if the system misses actual fraud. Too many false positives or false negatives can make
+        the software ineffective and raise ethical concerns.
+      </p>
+
+      <image source="_static/Unit4images/ethical-matrix-fraud-detector.webp" alt="Ethical Matrix" width="90%" />
+
+      <activity label="ethical-matrix-activity">
+        <title>Ethical Matrix Activity</title>
+        <statement>
+          <p>
+            Teachers and schools are worried that AI tools make it easy to cheat and bypass learning. They want
+            to purchase software that can help them detect AI use in students' work, but these tools are not very effective.
+            They have false positives where innocent students are flagged as cheating and false negatives 
+            where actual cheating goes undetected. 
+          </p>
+          <ul>
+            <li>Create an ethical matrix with at least 3 rows for the 
+            different stakeholders/groups (using the matrix above or the <url href="https://sloanreview.mit.edu/article/auditing-algorithmic-risk/">article</url> as a guide) and columns for false positives 
+            and false negatives. 
+            In the cells, instead of colors, describe with a couple words whether and how that group is harmed 
+            or benefits from the false positives and false negatives. 
+            </li>
+            <li>
+            Create another matrix with the same stakeholders but with columns for the ethical concerns of 
+            fairness, transparency, and privacy. In the cells, describe whether and how the concerns affect 
+            each group.
+            </li>
+            <li>Given your ethical matrices, do you think schools should purchase AI detection software? Why 
+              or why not? What safeguards could be put in place to reduce the risks of false positives and 
+              false negatives?
+            </li>
+          </ul>
+        </statement>
+        <response/>
+      </activity>
+
+    <p>Using the ethical matrix, we can see that AI systems will affect different groups in different ways. 
+      Many AI systems are designed just to meet a specific goal, but they can have unintended consequences or 
+      uneven outcomes for other groups. 
+      The matrix helps us visualize the potential consequences of AI implementation and guide decision-making.
+    </p>
+
 
     <note>
       <title>4.6.B.1</title>
@@ -98,6 +800,74 @@
       </p>
     </note>
 
+    <activity label="matching-ai-goals">
+  <statement>
+    <p>
+      An AI navigation app like Google Maps gives directions for drivers.
+      The app may be designed or customized to optimize different goals.
+      Match each goal with the behavior the system is most likely to prioritize.
+    </p>
+  </statement>
+  <feedback>
+    <p>
+      An AI system's goal influences the outcomes it prioritizes.
+      A system designed to minimize travel time may make different
+      recommendations from one designed to minimize fuel
+      consumption or traffic.
+      These goals can sometimes conflict. For example, the
+      fastest route may not be the most fuel-efficient
+      route. 
+    </p>
+  </feedback>
+  <cardsort>
+    <match>
+      <premise>
+        Minimize travel time
+      </premise>
+      <response>
+        Recommends the fastest route
+      </response>
+    </match>
+    <match>
+      <premise>
+        Minimize fuel consumption
+      </premise>
+      <response>
+        Recommends routes with the shortest distance, even if they
+        are not faster.
+      </response>
+    </match>
+    <match>
+      <premise>
+        Minimize traffic congestion
+      </premise>
+      <response>
+        Avoids traffic jams, even if
+        the recommended route is longer.
+      </response>
+    </match>
+    <match>
+      <premise>
+        Minimize costs
+      </premise>
+      <response>
+        Avoids roads with tolls, even if
+        the recommended route is longer.
+      </response>
+    </match>
+     <match>
+      <premise>
+        Maximize use of app
+      </premise>
+      <response>
+        Recommends routes that keep users on the app longer, even if
+        they are not the fastest.
+      </response>
+    </match>
+  </cardsort>
+</activity>
+
+
     <note>
       <title>4.6.B.2</title>
       <p>
@@ -107,10 +877,92 @@
       </p>
     </note>
 
+  <activity label="ai-voice-recognition-new-context">
+  <statement>
+    <p>
+      A company trains an AI voice recognition system using
+      recordings of people speaking English in the United
+      States. They then decide to expand their product to Australia
+      and the UK.
+    </p>
+    <p>
+      Which statement best explains how the system may perform?
+    </p>
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement>
+        <p>
+          The system may not perform as well in Australia and the UK.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Correct. A system trained in one context may not
+          perform as well in another. In this case, because the system was trained on U.S. English, it may 
+          not recognize Australian or British accents as accurately.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          The system will perform equally well because English
+          is spoken in all three countries.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Speaking the same language does not guarantee
+          identical speech patterns. Differences in accents
+          and pronunciation may affect recognition.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          The system will automatically adapt to different
+          accents as soon as it is installed in a new country.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          An AI system does not necessarily adapt automatically
+          to differences in its operating environment. It may
+          require additional testing or training.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          The system's performance can change only if the
+          company modifies its source code for each country.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Performance can differ even when the software
+          remains unchanged. Differences between training
+          data and real-world use can affect the system's
+          results.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
+
+    <p>Developers usually test AI systems with a small group of users before scaling up to a larger audience. 
+      The <term>scale</term> of a system refers to how widely it is used.
+      Analyzing the impacts of an AI system before it scales up is crucial because any errors or biases may 
+      have a larger impact when the system is used by a larger audience. 
+    </p>
+
     <note>
       <title>4.6.B.3</title>
       <p>
-        The scale of an AI system refers to how widely it is used and how much it influences
+        The <term>scale</term> of an AI system refers to how widely it is used and how much it influences
         outcomes, such as the number of users, the volume of decisions it helps make, how often
         it is used, and the number of contexts in which it is used, including different schools,
         jobs, regions, or languages.
@@ -129,6 +981,95 @@
       </p>
     </note>
 
+  <activity label="ai-agent-safeguards">
+  <statement>
+    <p>
+      AI companies have recently been advertising personal AI agents, scaling up AI usage to a broader 
+      audience. More people are beginning to use AI agent apps to perform
+      tasks such as making appointments, booking travel,
+      and purchasing products. These agents may access personal information, credit cards, bank accounts,
+      and take actions on a user's behalf.
+    </p>
+    <p>
+      Which of the following are safeguards users could
+      apply to reduce the risks of using AI agents?
+      Select all that apply.
+    </p>
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement>
+        <p>
+          Require the agent to ask for confirmation (HITL) before
+          making purchases, spending money, or committing to appointments.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Correct. Requiring HITL (human in the loop) confirmation gives users an
+          opportunity to review important actions before
+          the agent carries them out.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="yes">
+      <statement>
+        <p>
+          Limit the personal information and account permissions the agent can access to only what
+          it needs to perform its tasks.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Correct. Limiting access reduces the amount of personal information that could be exposed or
+          misused if the agent makes a mistake or is compromised.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="yes">
+      <statement>
+        <p>
+          Set limits on how much the agent can spend. 
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Correct. Spending limits can reduce the potential consequences of mistakes or misuse.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          Trust that the AI agent will not make mistakes or misuse personal information.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Incorrect. AI agents can make mistakes or be misused, so it is important to apply safeguards
+          and monitor their actions.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
+
+    <p>In 2014, Amazon created an <url href="https://www.aclu.org/news/womens-rights/why-amazons-automated-hiring-tool-discriminated-against">AI resume-screening tool</url> using the resumes of their own employees as 
+      training data. During tests, they found that the tool was biased against women in software engineering 
+      roles! When they looked at the training data, they realized that most of 
+      their current software engineers were men and their resumes did not include women's colleges or women's 
+      sport teams. The tool was trained on a dataset that was not representative of the broader population, 
+      leading to biased results. Luckily, it was shut down during testing, however, resume screening AI tools 
+      are used widely today. Uneven outcomes can be due to training data, or 
+      design decisions, or how the AI is used. 
+    </p>
+
+    <p>It is important to test the fairness of AI systems before deploying them, and to 
+      maintain human oversight or human-in-the-loop (HITL). Although the U.S. does not yet have federal laws  
+      regulating AI tools, European laws restrict the use of fully-automated systems and require human 
+      involvement and transparency in critical decision-making systems. 
+    </p>
+
     <note>
       <title>4.6.B.5</title>
       <p>
@@ -139,44 +1080,115 @@
       </p>
     </note>
 
-    <note>
-      <title>4.6.B.6</title>
-      <p>
-        AI can reshape work and economic systems by changing the cost, speed, and quality of tasks.
-        This can increase productivity and create new jobs and skills needs, while also contributing
-        to job displacement or changes in wages and working conditions.
-      </p>
-    </note>
+    <activity label="ai-resume-screening">
+  <statement>
+    <p>
+      A company develops an AI system to help screen resumes for job
+      applications. During testing, the AI system works well for 95% of the cases
+      but sometimes incorrectly gives lower scores to qualified applicants. 
+    </p>
+    <p>
+      What should the company do next? Select all that apply.
+    </p>
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement>
+        <p>
+          The company should investigate the source of the bias and retrain the system before deploying it more widely.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Correct. When an AI system is used at a larger scale,
+          even a relatively small error or biased pattern can
+          affect many more people and have a greater overall
+          impact.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          Since no AI system is perfect and 95% of the cases are correct, the company can deploy the system and monitor its performance.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Even a small error rate can have a large impact when the system is used at scale. The company should
+          investigate and address the bias before deploying the system more widely.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="yes">
+      <statement>
+        <p>
+          The company should add human oversight to the system where humans review the AI's recommendations 
+          and make final decisions.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Human oversight can help catch errors and biased outcomes, especially in high-stakes decisions like
+          hiring. However, humans can also be biased.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          The company should not use AI for resume screening at all because it is impossible to eliminate 
+          bias.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          While it may be difficult to eliminate all bias, AI can still be used responsibly with careful 
+          design, testing, and human oversight. 
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+</activity>
 
-    <note>
-      <title>4.6.B.7</title>
-      <p>
-        AI shapes culture and communication by filtering what people see and what content gets
-        created and shared. When these systems are widely used, they can influence what spreads,
-        what is rewarded with attention, and what people consider normal or trustworthy.
-      </p>
-    </note>
-
-    <note>
-      <title>4.6.B.8</title>
-      <p>
-        AI systems can have environmental impacts due to energy use, computing infrastructure,
-        and material consumption.
-      </p>
-    </note>
-
-    <note>
-      <title>4.6.B.9</title>
-      <p>
-        To analyze AI's broader impact, consider how the system is used: identify who uses it and
-        who is affected, where it is deployed and at what scale, and how outputs influence decisions
-        and behavior. Use these observations to determine who benefits, who may be harmed or left
-        out, and what changes when context or scale changes.
-      </p>
-    </note>
   </subsection>
 
-  <subsection xml:id="LOs-4-6">
+ <subsection xml:id="ethics-project">
+ <title>AI Ethical Design Project</title>
+
+    <idx><h>unplugged</h><h>ethical design</h></idx>
+    <idx><h>projects</h><h>ethical design</h></idx>
+    <idx><h>POGIL group activity</h><h>ethical design</h></idx>
+
+ <p>Design an AI application that addresses a real-world problem and helps society.  You can work in groups or 
+  individually as informed by your instructor. This project only involves coming up with your idea and 
+  analyzing it with ethical design criteria. It does not require coding or implementation. </p>
+
+   <project label="ai-ethics-project">
+      <title>AI Ethical Design Project</title>
+      <statement>
+        <p>In groups or individually, design an AI application that addresses a real-world problem and helps society. Answer the following questions: </p>
+          <ol>
+            <li>What problem are you trying to solve? How will AI be used to address this problem?</li>
+            <li>Who will use the application? Who else, if anyone, might be affected by it?
+            </li>
+            <li>Which ethical criteria are important for your application?
+              Consider fairness, transparency, privacy, safety, and accountability. Explain which criteria matter
+              and why, and identify any other ethical criteria that apply.
+            </li>
+          <li>Complete an ethical matrix with at least 3 rows for stakeholders (users or others affected by the app)
+            and at least 3 columns for ethical criteria (using the matrix above or the <url href="https://sloanreview.mit.edu/article/auditing-algorithmic-risk/">article</url> as a guide). If relevant, include columns for false positives and
+            false negatives or other positive and negative effects. In each cell, describe whether and how
+            the ethical criterion harms, affects, or benefits that group.
+            What are some conclusions from the ethical matrix? </li>
+          <li>Describe at least three design decisions that address ethical concerns, for example to ensure privacy or transparency. What is the most important ethical trade-off you faced, and why did you make the choice you did?</li>
+   </ol>
+   </statement>
+   <response/>
+   </project>
+ </subsection>
+  
+ <subsection xml:id="LOs-4-6">
     <title>Learning Objectives Review</title>
 
     <remark>
@@ -196,5 +1208,54 @@
 
   <subsection xml:id="vocab-4-6">
    <title>Vocabulary Review</title>
+
+   <activity label="vocab-ethics">
+      <statement>
+        <p>
+          Review the vocabulary in this lesson. Drag the vocabulary term from the left and drop it
+          on its correct definition on the right.
+          Click the "Check Me" button to see if you are correct.
+        </p>
+      </statement>
+
+      <feedback>
+        <p>Find the words in the lesson above and try again.</p>
+      </feedback>
+
+      <cardsort>
+        <match>
+          <premise>ethical design criteria</premise>
+          <response>guidelines for AI development and evaluation</response>
+        </match>
+        <match>
+          <premise>transparency</premise>
+          <response>acknowledging the use of an AI system and how it works</response>
+        </match>
+        <match>
+          <premise>accountability</premise>
+          <response>determining who is responsible for the decisions and actions of the AI system</response>
+        </match>
+        <match>
+          <premise>fairness</premise>
+          <response>ensuring that the AI system works well for all groups of people</response>
+        </match>
+        <match>
+          <premise>privacy</premise>
+          <response>protecting personal information and data</response>
+          </match>
+          <match>
+            <premise>safety</premise>
+            <response>ensuring that the AI system does not cause harm</response>
+          </match>
+        <match>
+          <premise>scale</premise>
+          <response>how widely a system is used</response>
+        </match>
+        <match>
+          <premise>alignment</premise>
+          <response>ensuring that the AI system is aligned with human values</response>
+        </match>
+        </cardsort>
+        </activity>
   </subsection>
 </section>

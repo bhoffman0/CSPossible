@@ -12,7 +12,7 @@
   <brandlogo url="./index.html" source="_static/CSPossible.png" alt="CSPossible" />
 
   <!-- Rename Checkpoint for exercise to Activity -->
-  <rename element="inlineexercise">Activity</rename>
+  <rename element="exercise-inline">Activity</rename>
   <rename element="chapter">Unit</rename>
   <rename element="remark">Learning Objective</rename>
   <rename element="note">Essential Knowledge</rename>
