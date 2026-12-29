@@ -687,20 +687,6 @@
         </p>
       </feedback>
     </choice>
-    <choice>
-      <statement>
-      <p>
-        Increased air pollution
-      </p>
-      </statement>
-      <feedback>
-        <p>
-          Data centers themselves do not directly produce air
-          pollution, but the energy they consume may contribute
-          to air pollution if it comes from fossil fuel sources.
-        </p>
-      </feedback>
-    </choice>
        <choice>
       <statement>
       <p>
