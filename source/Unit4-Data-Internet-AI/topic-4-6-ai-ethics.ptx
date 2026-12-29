@@ -954,8 +954,7 @@
 </activity>
 
     <p>Developers usually test AI systems with a small group of users before scaling up to a larger audience. 
-      The <term>scale</term> or <term>scalability</term> of software refers to its ability to handle a larger 
-      number of users or a larger volume of data.
+      The <term>scale</term> of a system refers to how widely it is used.
       Analyzing the impacts of an AI system before it scales up is crucial because any errors or biases may 
       have a larger impact when the system is used by a larger audience. 
     </p>
